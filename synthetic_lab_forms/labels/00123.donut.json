@@ -1,0 +1,32 @@
+{
+  "gt_parse": {
+    "patient_name": "John Richard Hunter",
+    "dob": "03/03/1986",
+    "gender": "Male",
+    "patient_id": "VG042MZ8",
+    "patient_phone": "(386) 221-6746",
+    "patient_address": "891 Kayla Shoals Suite 290, Rasmussenmouth, WY 56921",
+    "physician_name": "Dr. Samantha Holt",
+    "npi": "1560346887",
+    "physician_phone": "(224) 594-0090",
+    "fax": "(167) 151-8304",
+    "tests_requested": [
+      "Lipid Panel",
+      "CMP",
+      "PTT"
+    ],
+    "tests_other": "",
+    "clinical_info": "Follow-up for diabetes management and glycemic monitoring.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "DX89I8YWGD",
+    "group_number": "4X4PZJ42",
+    "collection_date": "07/05/2025",
+    "collection_time": "06:30",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Stool",
+    "physician_signature": "Dr. Samantha Holt",
+    "order_date": "09/21/2025"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "sample_id": "00158",
+  "form_type": "lab_test_order_form",
+  "fields": {
+    "patient_name": "James Jessica Phillips",
+    "dob": "02/03/2004",
+    "gender": "Male",
+    "patient_id": "96DO9UZX",
+    "patient_phone": "(008) 698-0584",
+    "patient_address": "029 Mccall Ridge Apt. 917, West Julie, IA 45958",
+    "physician_name": "Dr. Gregory Smith",
+    "npi": "4199706021",
+    "physician_phone": "(825) 735-8921",
+    "fax": "(465) 649-5250",
+    "tests_requested": [
+      "CBC",
+      "Urinalysis",
+      "Hemoglobin A1c",
+      "Electrolyte Panel",
+      "CMP"
+    ],
+    "tests_other": "",
+    "clinical_info": "Renal function monitoring due to hypertension.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "DZDRHEZUL4",
+    "group_number": "AE6YA8S2",
+    "collection_date": "01/20/2026",
+    "collection_time": "02:45",
+    "am_pm": "PM",
+    "fasting": false,
+    "specimen_type": "Other",
+    "specimen_other_text": "Saliva",
+    "physician_signature": "Dr. Gregory Smith",
+    "order_date": "01/18/2026"
+  }
+}

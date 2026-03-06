@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Brian Stacie Marshall",
+    "dob": "08/23/1940",
+    "gender": "Male",
+    "patient_id": "RTSOYG9Z",
+    "patient_phone": "(460) 253-6252",
+    "patient_address": "41904 Sanders Stravenue, North Brittany, MP 82714",
+    "physician_name": "Dr. Jonathan Wood",
+    "npi": "4634273821",
+    "physician_phone": "(152) 022-4319",
+    "fax": "(181) 498-5773",
+    "tests_requested": [
+      "Liver Function Tests",
+      "Urinalysis",
+      "PTT",
+      "TSH",
+      "Electrolyte Panel",
+      "PT/INR"
+    ],
+    "tests_other": "Vitamin B6",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Humana",
+    "policy_number": "BDFHJ4D0JM",
+    "group_number": "U3MOMYVU",
+    "collection_date": "04/08/2025",
+    "collection_time": "07:15",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Jonathan Wood",
+    "order_date": "10/12/2025"
+  }
+}

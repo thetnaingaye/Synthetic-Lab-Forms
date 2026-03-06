@@ -1,0 +1,34 @@
+{
+  "gt_parse": {
+    "patient_name": "Christina Daniel Lambert",
+    "dob": "01/31/1992",
+    "gender": "Female",
+    "patient_id": "DBT8BZ9T",
+    "patient_phone": "(870) 990-8846",
+    "patient_address": "691 Bell Mount Apt. 499, Lake Dennisville, IA 40527",
+    "physician_name": "Dr. Tracy Church",
+    "npi": "7953562357",
+    "physician_phone": "(811) 199-7251",
+    "fax": "(081) 116-6283",
+    "tests_requested": [
+      "Hemoglobin A1c",
+      "PT/INR",
+      "BMP",
+      "Lipid Panel",
+      "TSH"
+    ],
+    "tests_other": "Magnesium",
+    "clinical_info": "Hyperlipidemia follow-up with cardiovascular risk screening.",
+    "insurance_provider": "Aetna",
+    "policy_number": "0ATH9KP6AS",
+    "group_number": "SSULJAF4",
+    "collection_date": "04/26/2025",
+    "collection_time": "08:00",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Tracy Church",
+    "order_date": "06/20/2025"
+  }
+}

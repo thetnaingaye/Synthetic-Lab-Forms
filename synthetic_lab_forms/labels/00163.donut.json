@@ -1,0 +1,32 @@
+{
+  "gt_parse": {
+    "patient_name": "Mark Tiffany Wells",
+    "dob": "06/14/1975",
+    "gender": "Male",
+    "patient_id": "H9H4YN8S",
+    "patient_phone": "(966) 470-2036",
+    "patient_address": "86256 Lopez Cape Suite 774, Port Joseph, AR 20309",
+    "physician_name": "Dr. Darrell Glover",
+    "npi": "6249153458",
+    "physician_phone": "(112) 389-9389",
+    "fax": "(808) 213-8786",
+    "tests_requested": [
+      "CBC",
+      "PT/INR",
+      "Iron Studies"
+    ],
+    "tests_other": "",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "HSSX0BJCKJ",
+    "group_number": "CO6MY4GW",
+    "collection_date": "01/13/2026",
+    "collection_time": "09:30",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Darrell Glover",
+    "order_date": "06/16/2025"
+  }
+}

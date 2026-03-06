@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Christopher Robert Marshall",
+    "dob": "12/13/1948",
+    "gender": "Male",
+    "patient_id": "6CN8SIWM",
+    "patient_phone": "(704) 862-1531",
+    "patient_address": "562 Robertson Coves Suite 371, Shannonberg, CT 07133",
+    "physician_name": "Dr. Matthew Thomas",
+    "npi": "0507730960",
+    "physician_phone": "(003) 587-0508",
+    "fax": "(453) 639-2429",
+    "tests_requested": [
+      "PT/INR",
+      "Liver Function Tests",
+      "CBC",
+      "Urinalysis"
+    ],
+    "tests_other": "Folate",
+    "clinical_info": "Urinary symptoms; screen for infection and related abnormalities.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "7FTMFWG895",
+    "group_number": "NA2FQZTI",
+    "collection_date": "08/13/2025",
+    "collection_time": "06:30",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Matthew Thomas",
+    "order_date": "04/20/2025"
+  }
+}

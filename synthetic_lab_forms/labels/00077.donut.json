@@ -1,0 +1,32 @@
+{
+  "gt_parse": {
+    "patient_name": "Julie Heather Welch",
+    "dob": "09/21/1996",
+    "gender": "Female",
+    "patient_id": "NGFLYRJ8",
+    "patient_phone": "(135) 183-7648",
+    "patient_address": "43030 Mahoney Passage Suite 874, Port Deborahport, MI 06766",
+    "physician_name": "Dr. Lisa Brown",
+    "npi": "1156066404",
+    "physician_phone": "(718) 957-7891",
+    "fax": "(147) 800-9725",
+    "tests_requested": [
+      "Iron Studies",
+      "Lipid Panel",
+      "BMP"
+    ],
+    "tests_other": "",
+    "clinical_info": "General medical review and preventive care panel.",
+    "insurance_provider": "Kaiser Permanente",
+    "policy_number": "5PQB5QBVNP",
+    "group_number": "Y1AJKPQK",
+    "collection_date": "02/16/2026",
+    "collection_time": "01:15",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Lisa Brown",
+    "order_date": "09/05/2025"
+  }
+}

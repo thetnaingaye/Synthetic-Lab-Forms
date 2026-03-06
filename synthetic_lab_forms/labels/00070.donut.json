@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Glenn Katie Lee",
+    "dob": "10/11/1937",
+    "gender": "Male",
+    "patient_id": "7X5IC86Z",
+    "patient_phone": "(709) 956-0592",
+    "patient_address": "880 Walter River, New Nicholas, GA 24204",
+    "physician_name": "Dr. Zoe Moore",
+    "npi": "0056438900",
+    "physician_phone": "(785) 867-5076",
+    "fax": "(441) 489-3140",
+    "tests_requested": [
+      "Electrolyte Panel",
+      "Iron Studies",
+      "CBC",
+      "PT/INR",
+      "Liver Function Tests",
+      "Kidney Function Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Hyperlipidemia follow-up with cardiovascular risk screening.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "VI052U9AZ3",
+    "group_number": "CEGBMXIK",
+    "collection_date": "04/30/2025",
+    "collection_time": "06:00",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Zoe Moore",
+    "order_date": "07/04/2025"
+  }
+}

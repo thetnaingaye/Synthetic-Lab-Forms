@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "David Joseph Moody",
+    "dob": "04/23/2000",
+    "gender": "Male",
+    "patient_id": "9XN4M41K",
+    "patient_phone": "(259) 623-1648",
+    "patient_address": "324 Charles Expressway, Brookeshire, PW 38329",
+    "physician_name": "Dr. Brittany Lara",
+    "npi": "4100923764",
+    "physician_phone": "(989) 033-7426",
+    "fax": "(598) 572-0740",
+    "tests_requested": [
+      "CBC",
+      "Kidney Function Panel",
+      "TSH",
+      "CMP"
+    ],
+    "tests_other": "",
+    "clinical_info": "General medical review and preventive care panel.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "IXAW63DW4C",
+    "group_number": "3EVWCHM4",
+    "collection_date": "03/24/2025",
+    "collection_time": "06:30",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Brittany Lara",
+    "order_date": "09/21/2025"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "David Heidi Turner",
+    "dob": "09/14/1968",
+    "gender": "Male",
+    "patient_id": "OFAS1EKT",
+    "patient_phone": "(647) 277-5751",
+    "patient_address": "8651 Smith Manor, Garciastad, SC 60759",
+    "physician_name": "Dr. Gabrielle Trujillo",
+    "npi": "8427682065",
+    "physician_phone": "(766) 265-2101",
+    "fax": "(144) 743-1909",
+    "tests_requested": [
+      "Iron Studies",
+      "PT/INR",
+      "PTT",
+      "Urinalysis",
+      "Kidney Function Panel",
+      "Electrolyte Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Pre-operative laboratory workup and coagulation testing.",
+    "insurance_provider": "Cigna",
+    "policy_number": "EPADAHP2RN",
+    "group_number": "ZBC1FJOT",
+    "collection_date": "12/04/2025",
+    "collection_time": "08:15",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Gabrielle Trujillo",
+    "order_date": "10/29/2025"
+  }
+}

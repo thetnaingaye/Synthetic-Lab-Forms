@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Brenda Justin Gallegos",
+    "dob": "01/25/1983",
+    "gender": "Female",
+    "patient_id": "JXQKD8UR",
+    "patient_phone": "(952) 043-3512",
+    "patient_address": "010 Lewis Drive Suite 143, Davidbury, MT 84249",
+    "physician_name": "Dr. Heather Taylor",
+    "npi": "9323563890",
+    "physician_phone": "(184) 216-4752",
+    "fax": "(723) 313-5406",
+    "tests_requested": [
+      "Urinalysis",
+      "Electrolyte Panel",
+      "Liver Function Tests",
+      "Kidney Function Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "TLXLZS49CD",
+    "group_number": "ZN1F0FP8",
+    "collection_date": "02/15/2026",
+    "collection_time": "01:30",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Heather Taylor",
+    "order_date": "06/26/2025"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "gt_parse": {
+    "patient_name": "Christian Kathryn Ryan",
+    "dob": "11/24/1971",
+    "gender": "Male",
+    "patient_id": "0PDW5PY6",
+    "patient_phone": "(072) 315-5710",
+    "patient_address": "0154 Brian Wells Apt. 171, East Donna, OH 22144",
+    "physician_name": "Dr. Kimberly Moreno",
+    "npi": "8629142208",
+    "physician_phone": "(961) 435-6428",
+    "fax": "(134) 255-9296",
+    "tests_requested": [
+      "Iron Studies",
+      "Hemoglobin A1c",
+      "Kidney Function Panel",
+      "Liver Function Tests",
+      "TSH"
+    ],
+    "tests_other": "",
+    "clinical_info": "Pre-operative laboratory workup and coagulation testing.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "UY0BVR6K2V",
+    "group_number": "MWWYZX4W",
+    "collection_date": "04/19/2025",
+    "collection_time": "01:00",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Sputum",
+    "physician_signature": "Dr. Kimberly Moreno",
+    "order_date": "09/29/2025"
+  }
+}

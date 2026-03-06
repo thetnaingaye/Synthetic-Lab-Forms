@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Ryan Michele Cohen",
+    "dob": "11/24/1978",
+    "gender": "Male",
+    "patient_id": "1W3LCZ6E",
+    "patient_phone": "(230) 913-8814",
+    "patient_address": "4691 Scott View Suite 785, New Laceyland, ME 93505",
+    "physician_name": "Dr. Teresa Perez",
+    "npi": "6983654556",
+    "physician_phone": "(330) 640-6902",
+    "fax": "(049) 383-6669",
+    "tests_requested": [
+      "Hemoglobin A1c",
+      "CMP",
+      "Electrolyte Panel",
+      "Lipid Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Suspected liver function abnormality; repeat chemistry panel.",
+    "insurance_provider": "Aetna",
+    "policy_number": "RTDQIJD44Y",
+    "group_number": "3NPZ5GP5",
+    "collection_date": "12/08/2025",
+    "collection_time": "02:15",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Other",
+    "specimen_other_text": "Stool",
+    "physician_signature": "Dr. Teresa Perez",
+    "order_date": "02/20/2026"
+  }
+}

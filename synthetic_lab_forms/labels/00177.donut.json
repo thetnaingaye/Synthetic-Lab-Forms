@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Amanda James Watson",
+    "dob": "04/18/1986",
+    "gender": "Female",
+    "patient_id": "24UNFTWR",
+    "patient_phone": "(777) 051-7696",
+    "patient_address": "03354 Curtis Parkway, Garyton, ME 38620",
+    "physician_name": "Dr. Alexis Morris",
+    "npi": "4754710969",
+    "physician_phone": "(234) 185-9132",
+    "fax": "(170) 659-6716",
+    "tests_requested": [
+      "Kidney Function Panel",
+      "Hemoglobin A1c",
+      "BMP",
+      "Iron Studies"
+    ],
+    "tests_other": "",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "ANKB23JPMK",
+    "group_number": "RQ2YVMZA",
+    "collection_date": "01/23/2026",
+    "collection_time": "11:45",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Other",
+    "specimen_other_text": "Stool",
+    "physician_signature": "Dr. Alexis Morris",
+    "order_date": "07/26/2025"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "gt_parse": {
+    "patient_name": "Alexis Kristy Young",
+    "dob": "12/15/2007",
+    "gender": "Female",
+    "patient_id": "3ACZSX0G",
+    "patient_phone": "(371) 194-8101",
+    "patient_address": "117 Strickland Passage Apt. 783, Lake Kristahaven, ME 60537",
+    "physician_name": "Dr. Mario Thompson",
+    "npi": "7294668123",
+    "physician_phone": "(235) 461-0705",
+    "fax": "(905) 069-7943",
+    "tests_requested": [
+      "PT/INR",
+      "Kidney Function Panel",
+      "CMP",
+      "Iron Studies",
+      "Liver Function Tests"
+    ],
+    "tests_other": "",
+    "clinical_info": "Suspected liver function abnormality; repeat chemistry panel.",
+    "insurance_provider": "Cigna",
+    "policy_number": "N6937XNCML",
+    "group_number": "DQZ05EV5",
+    "collection_date": "10/14/2025",
+    "collection_time": "05:15",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Stool",
+    "physician_signature": "Dr. Mario Thompson",
+    "order_date": "08/30/2025"
+  }
+}

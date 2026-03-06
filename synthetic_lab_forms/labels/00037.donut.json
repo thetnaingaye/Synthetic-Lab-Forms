@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Jennifer Charles Soto",
+    "dob": "10/10/1948",
+    "gender": "Female",
+    "patient_id": "T3G8CD31",
+    "patient_phone": "(346) 088-9601",
+    "patient_address": "31869 Kimberly Light Suite 749, Torreston, RI 97505",
+    "physician_name": "Dr. Brian Hernandez",
+    "npi": "1535163593",
+    "physician_phone": "(949) 300-9412",
+    "fax": "(350) 783-8827",
+    "tests_requested": [
+      "Urinalysis",
+      "Liver Function Tests",
+      "Hemoglobin A1c",
+      "Lipid Panel",
+      "BMP",
+      "CMP"
+    ],
+    "tests_other": "",
+    "clinical_info": "Suspected liver function abnormality; repeat chemistry panel.",
+    "insurance_provider": "Kaiser Permanente",
+    "policy_number": "LNNTXRGN74",
+    "group_number": "F9YECAZR",
+    "collection_date": "07/26/2025",
+    "collection_time": "12:45",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Sputum",
+    "physician_signature": "Dr. Brian Hernandez",
+    "order_date": "01/22/2026"
+  }
+}

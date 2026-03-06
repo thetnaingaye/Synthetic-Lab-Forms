@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Glen Gregory Lang",
+    "dob": "09/27/1991",
+    "gender": "Male",
+    "patient_id": "14OT4FPU",
+    "patient_phone": "(197) 327-1401",
+    "patient_address": "85156 Matthew Islands, East Jessica, NE 84290",
+    "physician_name": "Dr. Miranda Brown",
+    "npi": "1589636691",
+    "physician_phone": "(202) 144-1035",
+    "fax": "(108) 428-5182",
+    "tests_requested": [
+      "PTT",
+      "Hemoglobin A1c",
+      "CMP",
+      "PT/INR",
+      "TSH",
+      "Iron Studies"
+    ],
+    "tests_other": "CRP",
+    "clinical_info": "Routine wellness screening and baseline lab evaluation.",
+    "insurance_provider": "Cigna",
+    "policy_number": "I9EXBNXDXW",
+    "group_number": "BC1JLIDI",
+    "collection_date": "12/07/2025",
+    "collection_time": "11:30",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Miranda Brown",
+    "order_date": "12/04/2025"
+  }
+}

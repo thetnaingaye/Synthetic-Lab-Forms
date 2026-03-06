@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Nicole Elizabeth Miller",
+    "dob": "08/31/1958",
+    "gender": "Female",
+    "patient_id": "XD6ZMBYT",
+    "patient_phone": "(245) 628-7073",
+    "patient_address": "Unit 9380 Box 6868, DPO AP 62737",
+    "physician_name": "Dr. Maurice Weaver",
+    "npi": "1817456203",
+    "physician_phone": "(703) 832-1284",
+    "fax": "(195) 548-8672",
+    "tests_requested": [
+      "Liver Function Tests",
+      "Lipid Panel",
+      "PT/INR",
+      "Urinalysis"
+    ],
+    "tests_other": "",
+    "clinical_info": "Follow-up for diabetes management and glycemic monitoring.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "2Q78E5SFE0",
+    "group_number": "X7H2CPCC",
+    "collection_date": "12/24/2025",
+    "collection_time": "09:15",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Maurice Weaver",
+    "order_date": "12/24/2025"
+  }
+}

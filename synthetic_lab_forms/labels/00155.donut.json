@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Alfred Jackie Meza",
+    "dob": "08/14/1955",
+    "gender": "Male",
+    "patient_id": "8A906K37",
+    "patient_phone": "(181) 692-5082",
+    "patient_address": "427 Christopher Fort Apt. 087, West Samanthaborough, AS 17604",
+    "physician_name": "Dr. Anne Hart",
+    "npi": "4424370863",
+    "physician_phone": "(624) 201-2803",
+    "fax": "(338) 188-1341",
+    "tests_requested": [
+      "PT/INR",
+      "BMP",
+      "CMP",
+      "Hemoglobin A1c",
+      "Lipid Panel",
+      "Kidney Function Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Hyperlipidemia follow-up with cardiovascular risk screening.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "U2M6NWMUFG",
+    "group_number": "YN53KBH4",
+    "collection_date": "05/30/2025",
+    "collection_time": "08:00",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Anne Hart",
+    "order_date": "03/05/2026"
+  }
+}

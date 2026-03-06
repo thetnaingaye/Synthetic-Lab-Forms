@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Gregory Juan Ryan",
+    "dob": "06/24/1940",
+    "gender": "Male",
+    "patient_id": "GV46Q71T",
+    "patient_phone": "(923) 029-4719",
+    "patient_address": "126 Victoria Way Apt. 232, Mariafurt, NM 19135",
+    "physician_name": "Dr. Mario Padilla",
+    "npi": "9112053457",
+    "physician_phone": "(569) 809-3087",
+    "fax": "(699) 761-1403",
+    "tests_requested": [
+      "BMP",
+      "CMP",
+      "TSH",
+      "Urinalysis"
+    ],
+    "tests_other": "",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "7VH2D3LS11",
+    "group_number": "Q01YHYA0",
+    "collection_date": "01/03/2026",
+    "collection_time": "09:00",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Mario Padilla",
+    "order_date": "05/11/2025"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Cynthia Troy Ward",
+    "dob": "04/01/1989",
+    "gender": "Female",
+    "patient_id": "HA0MVF4S",
+    "patient_phone": "(832) 953-1166",
+    "patient_address": "Unit 2911 Box 4678, DPO AA 54166",
+    "physician_name": "Dr. Ashley Mcdonald",
+    "npi": "8719682992",
+    "physician_phone": "(998) 419-0253",
+    "fax": "(969) 041-8789",
+    "tests_requested": [
+      "Liver Function Tests",
+      "Electrolyte Panel",
+      "TSH",
+      "Kidney Function Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Hyperlipidemia follow-up with cardiovascular risk screening.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "2XOG4C8J6E",
+    "group_number": "07FPY1AE",
+    "collection_date": "09/28/2025",
+    "collection_time": "02:15",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Saliva",
+    "physician_signature": "Dr. Ashley Mcdonald",
+    "order_date": "04/19/2025"
+  }
+}

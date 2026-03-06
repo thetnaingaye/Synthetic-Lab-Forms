@@ -1,0 +1,32 @@
+{
+  "gt_parse": {
+    "patient_name": "Ronald Teresa Howard",
+    "dob": "03/11/1959",
+    "gender": "Male",
+    "patient_id": "S9M8YI03",
+    "patient_phone": "(977) 157-3918",
+    "patient_address": "753 Alexander Corners, Port Audreyfort, FL 12308",
+    "physician_name": "Dr. Robert Martin",
+    "npi": "6971263139",
+    "physician_phone": "(575) 813-6397",
+    "fax": "(426) 332-3829",
+    "tests_requested": [
+      "TSH",
+      "Iron Studies",
+      "Lipid Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Fatigue and dizziness; rule out anemia and thyroid dysfunction.",
+    "insurance_provider": "Humana",
+    "policy_number": "D1T46MH7G8",
+    "group_number": "YFH3XDVQ",
+    "collection_date": "07/30/2025",
+    "collection_time": "11:45",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Other",
+    "specimen_other_text": "Saliva",
+    "physician_signature": "Dr. Robert Martin",
+    "order_date": "01/14/2026"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Katie Natasha Shields",
+    "dob": "04/25/2004",
+    "gender": "Female",
+    "patient_id": "MDMMMXIX",
+    "patient_phone": "(590) 330-3485",
+    "patient_address": "44997 Sean Orchard Suite 588, Gibsonmouth, VI 25228",
+    "physician_name": "Dr. Joshua Tyler",
+    "npi": "9265933581",
+    "physician_phone": "(635) 736-3448",
+    "fax": "(785) 209-4270",
+    "tests_requested": [
+      "Urinalysis",
+      "Kidney Function Panel",
+      "PTT",
+      "Liver Function Tests",
+      "Electrolyte Panel",
+      "Iron Studies"
+    ],
+    "tests_other": "Ferritin",
+    "clinical_info": "General medical review and preventive care panel.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "VJUTPMC3SK",
+    "group_number": "XLOJSYT5",
+    "collection_date": "04/19/2025",
+    "collection_time": "03:30",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Sputum",
+    "physician_signature": "Dr. Joshua Tyler",
+    "order_date": "05/15/2025"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Connie Heather Torres",
+    "dob": "08/09/1988",
+    "gender": "Female",
+    "patient_id": "86LTHET2",
+    "patient_phone": "(837) 519-9199",
+    "patient_address": "855 Nelson Glen Apt. 135, Lake Amandaburgh, ID 28862",
+    "physician_name": "Dr. Bonnie Kennedy",
+    "npi": "3591387784",
+    "physician_phone": "(449) 892-7117",
+    "fax": "(625) 226-3645",
+    "tests_requested": [
+      "CMP",
+      "PT/INR",
+      "Kidney Function Panel",
+      "Hemoglobin A1c"
+    ],
+    "tests_other": "",
+    "clinical_info": "General medical review and preventive care panel.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "ZN4REGB1AJ",
+    "group_number": "O091C795",
+    "collection_date": "06/29/2025",
+    "collection_time": "10:15",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Bonnie Kennedy",
+    "order_date": "07/15/2025"
+  }
+}

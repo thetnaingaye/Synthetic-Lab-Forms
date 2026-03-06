@@ -1,0 +1,32 @@
+{
+  "gt_parse": {
+    "patient_name": "Catherine Jason Salinas",
+    "dob": "04/21/2006",
+    "gender": "Female",
+    "patient_id": "1NKBTFSH",
+    "patient_phone": "(073) 455-2231",
+    "patient_address": "083 John Lodge Suite 837, Westtown, CO 39067",
+    "physician_name": "Dr. Matthew Beard",
+    "npi": "0503057115",
+    "physician_phone": "(461) 672-0739",
+    "fax": "(064) 335-0396",
+    "tests_requested": [
+      "PTT",
+      "CBC",
+      "Liver Function Tests"
+    ],
+    "tests_other": "",
+    "clinical_info": "Urinary symptoms; screen for infection and related abnormalities.",
+    "insurance_provider": "Humana",
+    "policy_number": "FB3HN14EB8",
+    "group_number": "753AYEQA",
+    "collection_date": "11/19/2025",
+    "collection_time": "07:45",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Matthew Beard",
+    "order_date": "11/22/2025"
+  }
+}

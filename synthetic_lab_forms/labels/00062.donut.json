@@ -1,0 +1,34 @@
+{
+  "gt_parse": {
+    "patient_name": "Sophia Eric Webster",
+    "dob": "07/24/1950",
+    "gender": "Female",
+    "patient_id": "3EP0FLE1",
+    "patient_phone": "(344) 966-1993",
+    "patient_address": "9764 Kari Crescent Suite 614, Roseport, AZ 29404",
+    "physician_name": "Dr. Brandon Miller",
+    "npi": "5545207578",
+    "physician_phone": "(203) 283-4119",
+    "fax": "(387) 148-5942",
+    "tests_requested": [
+      "Electrolyte Panel",
+      "PT/INR",
+      "CMP",
+      "CBC",
+      "BMP"
+    ],
+    "tests_other": "",
+    "clinical_info": "Hyperlipidemia follow-up with cardiovascular risk screening.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "0EZF0ZPBDU",
+    "group_number": "RVFFFIA3",
+    "collection_date": "08/05/2025",
+    "collection_time": "03:30",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Brandon Miller",
+    "order_date": "12/03/2025"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "gt_parse": {
+    "patient_name": "Steven Meghan King",
+    "dob": "12/04/1937",
+    "gender": "Male",
+    "patient_id": "QUBWRP8G",
+    "patient_phone": "(550) 381-6075",
+    "patient_address": "818 Brittany Prairie Apt. 299, Meganshire, AZ 04219",
+    "physician_name": "Dr. Cynthia Pierce",
+    "npi": "9774799245",
+    "physician_phone": "(635) 891-5630",
+    "fax": "(673) 196-5772",
+    "tests_requested": [
+      "PTT",
+      "Hemoglobin A1c",
+      "TSH"
+    ],
+    "tests_other": "",
+    "clinical_info": "General medical review and preventive care panel.",
+    "insurance_provider": "Aetna",
+    "policy_number": "4B70LDOZY2",
+    "group_number": "NR4GLGPJ",
+    "collection_date": "01/19/2026",
+    "collection_time": "02:15",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Sputum",
+    "physician_signature": "Dr. Cynthia Pierce",
+    "order_date": "10/24/2025"
+  }
+}

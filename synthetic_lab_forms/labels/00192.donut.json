@@ -1,0 +1,34 @@
+{
+  "gt_parse": {
+    "patient_name": "Michael Selena Chen",
+    "dob": "02/11/1947",
+    "gender": "Male",
+    "patient_id": "4LMY2CXN",
+    "patient_phone": "(875) 909-5607",
+    "patient_address": "228 Page Trace Suite 879, Craigside, LA 55864",
+    "physician_name": "Dr. James Weber",
+    "npi": "9941173721",
+    "physician_phone": "(507) 136-5942",
+    "fax": "(495) 634-5709",
+    "tests_requested": [
+      "PTT",
+      "Lipid Panel",
+      "PT/INR",
+      "CBC",
+      "Kidney Function Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Follow-up for diabetes management and glycemic monitoring.",
+    "insurance_provider": "Cigna",
+    "policy_number": "ZJDCY98QHS",
+    "group_number": "FM8QPDNU",
+    "collection_date": "12/14/2025",
+    "collection_time": "10:00",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Stool",
+    "physician_signature": "Dr. James Weber",
+    "order_date": "11/20/2025"
+  }
+}

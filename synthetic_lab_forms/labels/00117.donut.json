@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Gilbert Kayla Friedman",
+    "dob": "10/08/2006",
+    "gender": "Male",
+    "patient_id": "9TA76NFC",
+    "patient_phone": "(433) 944-7612",
+    "patient_address": "7358 Reynolds Springs Suite 194, Lake Charles, KY 20715",
+    "physician_name": "Dr. Randy Ayala",
+    "npi": "6706852659",
+    "physician_phone": "(411) 935-4889",
+    "fax": "(272) 183-2483",
+    "tests_requested": [
+      "CBC",
+      "CMP",
+      "BMP",
+      "Kidney Function Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Aetna",
+    "policy_number": "AUE5RAU7BW",
+    "group_number": "HZMJBG3K",
+    "collection_date": "07/09/2025",
+    "collection_time": "06:45",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Randy Ayala",
+    "order_date": "06/22/2025"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Christopher Melissa Smith",
+    "dob": "11/27/1941",
+    "gender": "Male",
+    "patient_id": "I2FEXTB7",
+    "patient_phone": "(182) 189-7521",
+    "patient_address": "42939 Rhodes Plains Suite 621, Brianchester, IN 10464",
+    "physician_name": "Dr. Jamie Thomas",
+    "npi": "0111005430",
+    "physician_phone": "(085) 896-7158",
+    "fax": "(130) 078-2329",
+    "tests_requested": [
+      "PT/INR",
+      "Electrolyte Panel",
+      "BMP",
+      "PTT",
+      "Iron Studies",
+      "Lipid Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "General medical review and preventive care panel.",
+    "insurance_provider": "Humana",
+    "policy_number": "12J21TELO9",
+    "group_number": "LYDA09Q1",
+    "collection_date": "12/03/2025",
+    "collection_time": "11:15",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Jamie Thomas",
+    "order_date": "08/29/2025"
+  }
+}

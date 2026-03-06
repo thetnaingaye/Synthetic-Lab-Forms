@@ -1,0 +1,34 @@
+{
+  "gt_parse": {
+    "patient_name": "James Martha Porter",
+    "dob": "03/07/1944",
+    "gender": "Male",
+    "patient_id": "3K337OV9",
+    "patient_phone": "(661) 568-3524",
+    "patient_address": "772 Jackson Stravenue Suite 280, Port Melanieton, WV 01337",
+    "physician_name": "Dr. Diamond Cohen",
+    "npi": "3022042213",
+    "physician_phone": "(179) 655-9940",
+    "fax": "(791) 496-0458",
+    "tests_requested": [
+      "Urinalysis",
+      "CBC",
+      "Liver Function Tests",
+      "Lipid Panel",
+      "CMP"
+    ],
+    "tests_other": "",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Aetna",
+    "policy_number": "DO4XXWXJ46",
+    "group_number": "T9DNZWSS",
+    "collection_date": "05/11/2025",
+    "collection_time": "03:00",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Other",
+    "specimen_other_text": "Sputum",
+    "physician_signature": "Dr. Diamond Cohen",
+    "order_date": "12/21/2025"
+  }
+}

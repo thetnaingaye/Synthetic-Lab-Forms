@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "James Danielle Wise",
+    "dob": "10/31/1974",
+    "gender": "Male",
+    "patient_id": "PAIFOWP4",
+    "patient_phone": "(984) 740-3298",
+    "patient_address": "001 Wallace Crossing, Thomasberg, IL 91621",
+    "physician_name": "Dr. Cindy Wheeler",
+    "npi": "2516783466",
+    "physician_phone": "(830) 989-9786",
+    "fax": "(658) 648-5011",
+    "tests_requested": [
+      "PT/INR",
+      "Lipid Panel",
+      "Liver Function Tests",
+      "Hemoglobin A1c",
+      "Kidney Function Panel",
+      "Urinalysis"
+    ],
+    "tests_other": "",
+    "clinical_info": "Pre-operative laboratory workup and coagulation testing.",
+    "insurance_provider": "Aetna",
+    "policy_number": "7NRSKOQV33",
+    "group_number": "3C2UUDSQ",
+    "collection_date": "08/27/2025",
+    "collection_time": "08:00",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Cindy Wheeler",
+    "order_date": "01/30/2026"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "William John Reyes",
+    "dob": "01/03/1981",
+    "gender": "Male",
+    "patient_id": "DHJO5CTZ",
+    "patient_phone": "(154) 227-1433",
+    "patient_address": "662 Hanna Crossroad Suite 171, Smithberg, MT 86324",
+    "physician_name": "Dr. Melissa Jenkins",
+    "npi": "6907709623",
+    "physician_phone": "(679) 652-4099",
+    "fax": "(939) 728-1438",
+    "tests_requested": [
+      "Urinalysis",
+      "CMP",
+      "Liver Function Tests",
+      "Iron Studies"
+    ],
+    "tests_other": "",
+    "clinical_info": "Suspected liver function abnormality; repeat chemistry panel.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "JC2R07LP7D",
+    "group_number": "FJCP0TLZ",
+    "collection_date": "02/08/2026",
+    "collection_time": "12:45",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Melissa Jenkins",
+    "order_date": "04/18/2025"
+  }
+}

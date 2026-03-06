@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Francisco Margaret Duncan",
+    "dob": "03/24/1944",
+    "gender": "Male",
+    "patient_id": "NNXXYMXU",
+    "patient_phone": "(790) 388-5718",
+    "patient_address": "061 Cline Trail, Markside, NH 01545",
+    "physician_name": "Dr. David Nunez",
+    "npi": "5314049942",
+    "physician_phone": "(400) 606-8844",
+    "fax": "(564) 182-2570",
+    "tests_requested": [
+      "PTT",
+      "PT/INR",
+      "Iron Studies",
+      "CMP"
+    ],
+    "tests_other": "",
+    "clinical_info": "Routine wellness screening and baseline lab evaluation.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "FSUMUXQJCT",
+    "group_number": "PVEV64GR",
+    "collection_date": "08/18/2025",
+    "collection_time": "09:00",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. David Nunez",
+    "order_date": "02/27/2026"
+  }
+}

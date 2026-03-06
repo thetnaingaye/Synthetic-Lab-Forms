@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "David Virginia Stephens",
+    "dob": "10/14/1953",
+    "gender": "Male",
+    "patient_id": "35ZWQYT3",
+    "patient_phone": "(957) 074-3259",
+    "patient_address": "759 Price Falls Apt. 593, Port Kimberlyton, AS 62325",
+    "physician_name": "Dr. Andrew Reyes",
+    "npi": "8560425304",
+    "physician_phone": "(053) 976-1822",
+    "fax": "(545) 896-3156",
+    "tests_requested": [
+      "CMP",
+      "TSH",
+      "Urinalysis",
+      "Hemoglobin A1c",
+      "CBC",
+      "BMP"
+    ],
+    "tests_other": "",
+    "clinical_info": "Follow-up for diabetes management and glycemic monitoring.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "72VWMD5TFU",
+    "group_number": "2SNX1SE3",
+    "collection_date": "04/08/2025",
+    "collection_time": "04:45",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Andrew Reyes",
+    "order_date": "03/03/2026"
+  }
+}

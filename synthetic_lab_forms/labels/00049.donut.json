@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Ashley Patrick Howard",
+    "dob": "06/25/1996",
+    "gender": "Female",
+    "patient_id": "TS1FB2VI",
+    "patient_phone": "(779) 103-6306",
+    "patient_address": "0909 Wall Heights Apt. 953, New John, WV 94994",
+    "physician_name": "Dr. Kenneth Lyons",
+    "npi": "1274989586",
+    "physician_phone": "(553) 277-6752",
+    "fax": "(358) 307-8008",
+    "tests_requested": [
+      "Electrolyte Panel",
+      "CMP",
+      "CBC",
+      "Hemoglobin A1c"
+    ],
+    "tests_other": "",
+    "clinical_info": "Urinary symptoms; screen for infection and related abnormalities.",
+    "insurance_provider": "Aetna",
+    "policy_number": "QNSVSOJRPP",
+    "group_number": "7R93FEZE",
+    "collection_date": "03/11/2025",
+    "collection_time": "12:15",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Kenneth Lyons",
+    "order_date": "03/16/2025"
+  }
+}

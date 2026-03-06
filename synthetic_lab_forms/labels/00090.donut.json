@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Kathy Kathy Ramirez",
+    "dob": "01/11/1984",
+    "gender": "Female",
+    "patient_id": "82U6ZV3I",
+    "patient_phone": "(583) 831-3549",
+    "patient_address": "5585 James Pass, Porterton, AZ 18462",
+    "physician_name": "Dr. Veronica Becker",
+    "npi": "9703177374",
+    "physician_phone": "(203) 657-9438",
+    "fax": "(281) 962-0855",
+    "tests_requested": [
+      "Lipid Panel",
+      "Liver Function Tests",
+      "PTT",
+      "PT/INR"
+    ],
+    "tests_other": "",
+    "clinical_info": "Hyperlipidemia follow-up with cardiovascular risk screening.",
+    "insurance_provider": "UnitedHealthcare",
+    "policy_number": "P3AJFAX1CQ",
+    "group_number": "6FWTV1DJ",
+    "collection_date": "10/16/2025",
+    "collection_time": "08:30",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Stool",
+    "physician_signature": "Dr. Veronica Becker",
+    "order_date": "03/10/2025"
+  }
+}

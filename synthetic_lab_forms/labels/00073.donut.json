@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Susan Dylan Kim",
+    "dob": "04/22/2003",
+    "gender": "Female",
+    "patient_id": "WIV5HHQR",
+    "patient_phone": "(141) 605-7244",
+    "patient_address": "60685 Paul Common Suite 305, Port Jennifermouth, WY 19643",
+    "physician_name": "Dr. Stacey Walker",
+    "npi": "6706662359",
+    "physician_phone": "(888) 646-5522",
+    "fax": "(987) 442-4196",
+    "tests_requested": [
+      "Iron Studies",
+      "PT/INR",
+      "Hemoglobin A1c",
+      "CMP",
+      "Liver Function Tests",
+      "CBC"
+    ],
+    "tests_other": "",
+    "clinical_info": "Renal function monitoring due to hypertension.",
+    "insurance_provider": "Kaiser Permanente",
+    "policy_number": "OE545VYBJH",
+    "group_number": "4OULYO3P",
+    "collection_date": "10/24/2025",
+    "collection_time": "12:30",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Sputum",
+    "physician_signature": "Dr. Stacey Walker",
+    "order_date": "10/20/2025"
+  }
+}

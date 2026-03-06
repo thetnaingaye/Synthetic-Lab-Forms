@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Kenneth Kendra Cardenas",
+    "dob": "07/03/1975",
+    "gender": "Male",
+    "patient_id": "8XKV4VTC",
+    "patient_phone": "(036) 597-0609",
+    "patient_address": "Unit 8364 Box 4089, DPO AP 23456",
+    "physician_name": "Dr. Joel Walter",
+    "npi": "2544591943",
+    "physician_phone": "(067) 646-4585",
+    "fax": "(448) 815-1906",
+    "tests_requested": [
+      "BMP",
+      "CBC",
+      "Liver Function Tests",
+      "PT/INR"
+    ],
+    "tests_other": "",
+    "clinical_info": "Renal function monitoring due to hypertension.",
+    "insurance_provider": "Kaiser Permanente",
+    "policy_number": "SOGWIBJB6M",
+    "group_number": "9NWYUBEK",
+    "collection_date": "06/02/2025",
+    "collection_time": "12:15",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Other",
+    "specimen_other_text": "Sputum",
+    "physician_signature": "Dr. Joel Walter",
+    "order_date": "09/12/2025"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Andrea Alicia Romero",
+    "dob": "05/30/1990",
+    "gender": "Female",
+    "patient_id": "LIG5GKZJ",
+    "patient_phone": "(453) 646-8083",
+    "patient_address": "65405 Michael Street Apt. 952, West Amyburgh, MP 90243",
+    "physician_name": "Dr. Vanessa Spencer",
+    "npi": "5273872658",
+    "physician_phone": "(707) 240-1611",
+    "fax": "(533) 507-6804",
+    "tests_requested": [
+      "CMP",
+      "PT/INR",
+      "Lipid Panel",
+      "Electrolyte Panel",
+      "Iron Studies",
+      "BMP"
+    ],
+    "tests_other": "",
+    "clinical_info": "Renal function monitoring due to hypertension.",
+    "insurance_provider": "Cigna",
+    "policy_number": "XD6LQGA3QU",
+    "group_number": "PO4JNMYK",
+    "collection_date": "11/07/2025",
+    "collection_time": "07:30",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Vanessa Spencer",
+    "order_date": "08/03/2025"
+  }
+}

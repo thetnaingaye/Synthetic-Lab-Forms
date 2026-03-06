@@ -1,0 +1,34 @@
+{
+  "gt_parse": {
+    "patient_name": "Jennifer Savannah Johns",
+    "dob": "11/11/1979",
+    "gender": "Female",
+    "patient_id": "QFDTN0PL",
+    "patient_phone": "(014) 903-8481",
+    "patient_address": "USNV Mitchell, FPO AE 12226",
+    "physician_name": "Dr. Thomas Gonzalez",
+    "npi": "4091284954",
+    "physician_phone": "(826) 113-3007",
+    "fax": "(054) 098-6901",
+    "tests_requested": [
+      "TSH",
+      "PT/INR",
+      "Kidney Function Panel",
+      "CBC",
+      "Electrolyte Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Follow-up for diabetes management and glycemic monitoring.",
+    "insurance_provider": "Cigna",
+    "policy_number": "9NY3MUB6LB",
+    "group_number": "U9W3GGO9",
+    "collection_date": "01/10/2026",
+    "collection_time": "05:00",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Other",
+    "specimen_other_text": "Saliva",
+    "physician_signature": "Dr. Thomas Gonzalez",
+    "order_date": "05/07/2025"
+  }
+}

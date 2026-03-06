@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Nancy Joshua Lawrence",
+    "dob": "03/17/1985",
+    "gender": "Female",
+    "patient_id": "BL08KG68",
+    "patient_phone": "(070) 448-6426",
+    "patient_address": "Unit 3435 Box 2408, DPO AE 36455",
+    "physician_name": "Dr. Kathleen Carlson",
+    "npi": "4460826821",
+    "physician_phone": "(031) 056-3019",
+    "fax": "(126) 655-9730",
+    "tests_requested": [
+      "Kidney Function Panel",
+      "Hemoglobin A1c",
+      "PTT",
+      "CBC"
+    ],
+    "tests_other": "",
+    "clinical_info": "Pre-operative laboratory workup and coagulation testing.",
+    "insurance_provider": "Cigna",
+    "policy_number": "NNCPTKEZJS",
+    "group_number": "SZWD0W9R",
+    "collection_date": "03/19/2025",
+    "collection_time": "06:15",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Kathleen Carlson",
+    "order_date": "07/31/2025"
+  }
+}

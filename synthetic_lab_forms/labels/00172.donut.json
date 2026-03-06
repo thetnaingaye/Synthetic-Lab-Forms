@@ -1,0 +1,32 @@
+{
+  "gt_parse": {
+    "patient_name": "Tracy Mary Hoffman",
+    "dob": "11/28/1995",
+    "gender": "Female",
+    "patient_id": "0TLDO1VA",
+    "patient_phone": "(743) 639-0563",
+    "patient_address": "54544 Lopez Path Apt. 096, Erintown, SD 65692",
+    "physician_name": "Dr. Brittney Campbell",
+    "npi": "8546909687",
+    "physician_phone": "(468) 399-4502",
+    "fax": "(949) 441-4220",
+    "tests_requested": [
+      "CMP",
+      "PT/INR",
+      "Hemoglobin A1c"
+    ],
+    "tests_other": "",
+    "clinical_info": "Follow-up for diabetes management and glycemic monitoring.",
+    "insurance_provider": "Cigna",
+    "policy_number": "EGG4JYS2Z3",
+    "group_number": "CYI0PLA6",
+    "collection_date": "01/14/2026",
+    "collection_time": "10:30",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Brittney Campbell",
+    "order_date": "10/09/2025"
+  }
+}

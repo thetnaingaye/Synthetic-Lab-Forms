@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Juan Christopher Gay",
+    "dob": "05/18/1943",
+    "gender": "Male",
+    "patient_id": "IUDUAHGK",
+    "patient_phone": "(959) 025-7354",
+    "patient_address": "4846 Baird Gardens, Arnoldfurt, ID 79062",
+    "physician_name": "Dr. Robin Murray",
+    "npi": "9133221911",
+    "physician_phone": "(177) 503-1263",
+    "fax": "(945) 281-0846",
+    "tests_requested": [
+      "BMP",
+      "Iron Studies",
+      "Liver Function Tests",
+      "CBC"
+    ],
+    "tests_other": "Vitamin B6",
+    "clinical_info": "Follow-up for diabetes management and glycemic monitoring.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "9RDPXDFOVD",
+    "group_number": "79C9MV9E",
+    "collection_date": "08/01/2025",
+    "collection_time": "10:30",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Robin Murray",
+    "order_date": "10/15/2025"
+  }
+}

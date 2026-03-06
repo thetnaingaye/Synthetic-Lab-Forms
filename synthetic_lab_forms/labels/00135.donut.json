@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Aaron Susan Harris",
+    "dob": "01/19/1995",
+    "gender": "Male",
+    "patient_id": "UD8T7D2T",
+    "patient_phone": "(472) 654-4489",
+    "patient_address": "1541 Beck Run, North Randy, ME 95657",
+    "physician_name": "Dr. Haley Anderson",
+    "npi": "6149952407",
+    "physician_phone": "(469) 910-2814",
+    "fax": "(047) 797-9267",
+    "tests_requested": [
+      "Electrolyte Panel",
+      "Liver Function Tests",
+      "PT/INR",
+      "Urinalysis"
+    ],
+    "tests_other": "",
+    "clinical_info": "Follow-up for diabetes management and glycemic monitoring.",
+    "insurance_provider": "Aetna",
+    "policy_number": "29KJPQ8SEU",
+    "group_number": "TLPF4G9H",
+    "collection_date": "06/28/2025",
+    "collection_time": "02:45",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Haley Anderson",
+    "order_date": "02/27/2026"
+  }
+}

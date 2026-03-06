@@ -1,0 +1,34 @@
+{
+  "gt_parse": {
+    "patient_name": "Wesley Michelle Smith",
+    "dob": "04/07/1948",
+    "gender": "Male",
+    "patient_id": "KOJTPV60",
+    "patient_phone": "(602) 685-0785",
+    "patient_address": "514 Moore Alley Suite 828, Port Colleenhaven, PA 26572",
+    "physician_name": "Dr. Jennifer Maldonado",
+    "npi": "7154294894",
+    "physician_phone": "(431) 144-6470",
+    "fax": "(021) 788-0840",
+    "tests_requested": [
+      "BMP",
+      "CMP",
+      "CBC",
+      "PTT",
+      "Electrolyte Panel"
+    ],
+    "tests_other": "",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Cigna",
+    "policy_number": "WRPBJEK5RB",
+    "group_number": "W2ZLAOI4",
+    "collection_date": "01/07/2026",
+    "collection_time": "10:30",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Jennifer Maldonado",
+    "order_date": "01/05/2026"
+  }
+}

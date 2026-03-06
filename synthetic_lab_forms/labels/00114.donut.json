@@ -1,0 +1,32 @@
+{
+  "gt_parse": {
+    "patient_name": "Brian Cole Hernandez",
+    "dob": "07/14/1998",
+    "gender": "Male",
+    "patient_id": "CYC3T13H",
+    "patient_phone": "(347) 152-3040",
+    "patient_address": "1567 Veronica Fork Suite 101, Grayside, NJ 07856",
+    "physician_name": "Dr. James Fox",
+    "npi": "5631551233",
+    "physician_phone": "(877) 544-0720",
+    "fax": "(734) 373-8573",
+    "tests_requested": [
+      "Iron Studies",
+      "TSH",
+      "Liver Function Tests"
+    ],
+    "tests_other": "CRP",
+    "clinical_info": "Renal function monitoring due to hypertension.",
+    "insurance_provider": "Aetna",
+    "policy_number": "GSVPI2JONE",
+    "group_number": "W1MKDWVM",
+    "collection_date": "02/07/2026",
+    "collection_time": "12:00",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Urine",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. James Fox",
+    "order_date": "03/16/2025"
+  }
+}

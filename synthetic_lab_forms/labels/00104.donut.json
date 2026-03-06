@@ -1,0 +1,33 @@
+{
+  "gt_parse": {
+    "patient_name": "Andrew Melvin Brown",
+    "dob": "02/13/1955",
+    "gender": "Male",
+    "patient_id": "D7Z4KSO0",
+    "patient_phone": "(867) 343-4706",
+    "patient_address": "46226 Haney Light Suite 661, Lake Michelle, DE 23893",
+    "physician_name": "Dr. Virginia Michael",
+    "npi": "1170019523",
+    "physician_phone": "(808) 014-3701",
+    "fax": "(283) 851-5484",
+    "tests_requested": [
+      "Lipid Panel",
+      "Urinalysis",
+      "PT/INR",
+      "Hemoglobin A1c"
+    ],
+    "tests_other": "Magnesium",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Kaiser Permanente",
+    "policy_number": "6W93K8EKT2",
+    "group_number": "92MI560T",
+    "collection_date": "08/10/2025",
+    "collection_time": "08:30",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Virginia Michael",
+    "order_date": "11/18/2025"
+  }
+}

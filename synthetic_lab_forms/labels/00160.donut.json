@@ -1,0 +1,32 @@
+{
+  "gt_parse": {
+    "patient_name": "Johnny Nicholas Payne",
+    "dob": "06/02/1936",
+    "gender": "Male",
+    "patient_id": "1YD3W6Q7",
+    "patient_phone": "(984) 533-3343",
+    "patient_address": "71040 Green Cove, West Georgefurt, GA 96443",
+    "physician_name": "Dr. Craig Mendoza",
+    "npi": "5607180495",
+    "physician_phone": "(028) 584-3734",
+    "fax": "(242) 403-1494",
+    "tests_requested": [
+      "Kidney Function Panel",
+      "Lipid Panel",
+      "Liver Function Tests"
+    ],
+    "tests_other": "",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "K6CMWSH0WF",
+    "group_number": "WOJQ44G2",
+    "collection_date": "03/02/2026",
+    "collection_time": "09:00",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "specimen_other_text": "",
+    "physician_signature": "Dr. Craig Mendoza",
+    "order_date": "03/26/2025"
+  }
+}

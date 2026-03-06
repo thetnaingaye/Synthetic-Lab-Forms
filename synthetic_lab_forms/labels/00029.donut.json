@@ -1,0 +1,35 @@
+{
+  "gt_parse": {
+    "patient_name": "Christine Mark Juarez",
+    "dob": "08/18/1981",
+    "gender": "Female",
+    "patient_id": "TUGUR9U1",
+    "patient_phone": "(318) 127-9157",
+    "patient_address": "70805 Debra Tunnel Apt. 033, New Elijahberg, NJ 88248",
+    "physician_name": "Dr. Nicholas Walton",
+    "npi": "8660368846",
+    "physician_phone": "(023) 679-4629",
+    "fax": "(071) 408-9517",
+    "tests_requested": [
+      "Liver Function Tests",
+      "CMP",
+      "BMP",
+      "Kidney Function Panel",
+      "Electrolyte Panel",
+      "Hemoglobin A1c"
+    ],
+    "tests_other": "",
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Humana",
+    "policy_number": "ZWYMX9DJOY",
+    "group_number": "OHAZ7T0U",
+    "collection_date": "05/12/2025",
+    "collection_time": "07:30",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Other",
+    "specimen_other_text": "Stool",
+    "physician_signature": "Dr. Nicholas Walton",
+    "order_date": "09/10/2025"
+  }
+}

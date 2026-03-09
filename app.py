@@ -23,7 +23,7 @@ from reportlab.pdfgen import canvas
 # ============================================================
 
 OUTPUT_DIR = "synthetic_lab_forms"
-TEMPLATE_PDF_NAME = "lab_test_order_form_template.pdf"
+TEMPLATE_PDF_NAME = "lab_test_order_form_template_1.pdf"
 NUM_SAMPLES = 200
 IMAGE_DPI = 180
 
@@ -345,17 +345,17 @@ def create_template_pdf(output_pdf_path: str):
     c.setLineWidth(1)
 
     # Patient info box
-    c.rect(0.55 * inch, 6.85 * inch, 3.5 * inch, 2.85 * inch)
+    c.rect(0.55 * inch, 6.85 * inch, 3.75 * inch, 2.85 * inch)
     c.setFont("Helvetica-Bold", 11)
     c.drawString(0.7 * inch, 9.42 * inch, "PATIENT INFORMATION")
     c.line(0.55 * inch, 9.28 * inch, 4.05 * inch, 9.28 * inch)
 
     c.setFont("Helvetica", 11)
     c.drawString(0.7 * inch, 8.75 * inch, "Patient Name:")
-    c.line(1.45 * inch, 8.72 * inch, 3.85 * inch, 8.72 * inch)
+    c.line(1.70 * inch, 8.72 * inch, 3.85 * inch, 8.72 * inch)
 
     c.drawString(0.7 * inch, 8.31 * inch, "Date of Birth:")
-    c.line(1.55 * inch, 8.28 * inch, 3.0 * inch, 8.28 * inch)
+    c.line(1.65 * inch, 8.28 * inch, 3.0 * inch, 8.28 * inch)
 
     c.drawString(0.7 * inch, 7.99 * inch, "Gender:")
     draw_checkbox(c, 1.72 * inch, 7.96 * inch, 10)
@@ -363,40 +363,39 @@ def create_template_pdf(output_pdf_path: str):
     draw_checkbox(c, 2.52 * inch, 7.96 * inch, 10)
     c.drawString(2.68 * inch, 7.99 * inch, "Female")
 
-    c.drawString(0.7 * inch, 7.85 * inch, "")
-    c.drawString(0.7 * inch, 7.85 * inch, "Patient ID:")
-    c.line(1.45 * inch, 7.82 * inch, 3.85 * inch, 7.82 * inch)
+    c.drawString(0.7 * inch, 7.65 * inch, "Patient ID:")
+    c.line(1.45 * inch, 7.62 * inch, 3.85 * inch, 7.62 * inch)
 
-    c.drawString(0.7 * inch, 7.41 * inch, "Phone:")
-    c.line(1.12 * inch, 7.38 * inch, 3.85 * inch, 7.38 * inch)
+    c.drawString(0.7 * inch, 7.35 * inch, "Phone:")
+    c.line(1.22 * inch, 7.32 * inch, 3.85 * inch, 7.32 * inch)
 
     c.drawString(0.7 * inch, 6.98 * inch, "Address:")
-    c.line(1.02 * inch, 6.95 * inch, 3.85 * inch, 6.95 * inch)
+    c.line(1.30 * inch, 6.95 * inch, 4.15 * inch, 6.95 * inch)
 
     # Physician box
-    c.rect(4.25 * inch, 7.45 * inch, 3.5 * inch, 2.25 * inch)
+    c.rect(4.45 * inch, 6.85* inch, 3.5 * inch, 2.85 * inch)
     c.setFont("Helvetica-Bold", 11)
-    c.drawString(4.4 * inch, 9.42 * inch, "ORDERING PHYSICIAN")
-    c.line(4.25 * inch, 9.28 * inch, 7.75 * inch, 9.28 * inch)
+    c.drawString(4.6 * inch, 9.42 * inch, "ORDERING PHYSICIAN")
+    c.line(4.45 * inch, 9.28 * inch, 7.75 * inch, 9.28 * inch)
 
     c.setFont("Helvetica", 11)
-    c.drawString(4.4 * inch, 8.75 * inch, "Physician Name:")
-    c.line(5.65 * inch, 8.72 * inch, 7.65 * inch, 8.72 * inch)
+    c.drawString(4.55 * inch, 8.75 * inch, "Physician Name:")
+    c.line(5.75 * inch, 8.72 * inch, 7.65 * inch, 8.72 * inch)
 
-    c.drawString(4.4 * inch, 8.31 * inch, "NPI #:")
-    c.line(5.28 * inch, 8.28 * inch, 7.65 * inch, 8.28 * inch)
+    c.drawString(4.55 * inch, 8.31 * inch, "NPI #:")
+    c.line(5.18 * inch, 8.28 * inch, 7.65 * inch, 8.28 * inch)
 
-    c.drawString(4.4 * inch, 7.87 * inch, "Phone:")
+    c.drawString(4.55 * inch, 7.87 * inch, "Phone:")
     c.line(5.20 * inch, 7.84 * inch, 7.65 * inch, 7.84 * inch)
 
-    c.drawString(4.4 * inch, 7.43 * inch, "Fax:")
+    c.drawString(4.55 * inch, 7.43 * inch, "Fax:")
     c.line(5.00 * inch, 7.40 * inch, 7.65 * inch, 7.40 * inch)
 
     # Tests requested box
-    c.rect(0.55 * inch, 3.88 * inch, 7.2 * inch, 2.55 * inch)
+    c.rect(0.55 * inch, 4.18 * inch, 7.40 * inch, 2.55 * inch)
     c.setFont("Helvetica-Bold", 11)
-    c.drawCentredString(4.15 * inch, 6.15 * inch, "TESTS REQUESTED")
-    c.line(0.55 * inch, 5.98 * inch, 7.75 * inch, 5.98 * inch)
+    c.drawCentredString(4.15 * inch, 6.55 * inch, "TESTS REQUESTED")
+    c.line(0.55 * inch, 6.38 * inch, 7.95 * inch, 6.38 * inch)
 
     c.setFont("Helvetica", 10.5)
 
@@ -445,46 +444,43 @@ def create_template_pdf(output_pdf_path: str):
     draw_checkbox(c, 2.05 * inch, 4.35 * inch, 10)
     c.drawString(2.23 * inch, 4.38 * inch, "PTT")
 
-    # Row 7
-    draw_checkbox(c, 0.72 * inch, 4.03 * inch, 10)
-    c.drawString(0.90 * inch, 4.06 * inch, "Other:")
-    c.line(1.35 * inch, 4.03 * inch, 3.95 * inch, 4.03 * inch)
+
 
     # Clinical info box
-    c.rect(0.55 * inch, 2.95 * inch, 7.2 * inch, 0.75 * inch)
+    c.rect(0.55 * inch, 3.25 * inch, 7.4 * inch, 0.75 * inch)
     c.setFont("Helvetica-Bold", 11)
-    c.drawString(0.70 * inch, 3.52 * inch, "CLINICAL INFORMATION / DIAGNOSIS")
-    c.line(0.55 * inch, 3.40 * inch, 7.75 * inch, 3.40 * inch)
+    c.drawString(0.70 * inch, 3.78 * inch, "CLINICAL INFORMATION / DIAGNOSIS")
+    c.line(0.55 * inch, 3.65 * inch, 7.95 * inch, 3.65 * inch)
     c.setFont("Helvetica", 10.5)
-    c.line(0.75 * inch, 3.15 * inch, 7.50 * inch, 3.15 * inch)
+    c.line(0.75 * inch, 3.38 * inch, 7.50 * inch, 3.38 * inch)
 
     # Insurance box
-    c.rect(0.55 * inch, 1.45 * inch, 3.5 * inch, 1.10 * inch)
+    c.rect(0.55 * inch, 1.05 * inch, 3.6 * inch, 2.10 * inch)
     c.setFont("Helvetica-Bold", 11)
-    c.drawString(0.70 * inch, 2.40 * inch, "INSURANCE INFORMATION")
-    c.line(0.55 * inch, 2.30 * inch, 4.05 * inch, 2.30 * inch)
+    c.drawString(0.70 * inch, 2.90 * inch, "INSURANCE INFORMATION")
+    c.line(0.55 * inch, 2.77* inch, 4.05 * inch, 2.77 * inch)
     c.setFont("Helvetica", 10.5)
-    c.drawString(0.70 * inch, 2.83 * inch, "Insurance Provider:")
-    c.line(1.90 * inch, 2.80 * inch, 3.85 * inch, 2.80 * inch)
+    c.drawString(0.70 * inch, 2.43 * inch, "Insurance Provider:")
+    c.line(1.95 * inch, 2.38 * inch, 3.85 * inch, 2.38 * inch)
 
-    c.drawString(0.70 * inch, 2.41 * inch, "Policy #:")
-    c.line(1.32 * inch, 2.38 * inch, 3.85 * inch, 2.38 * inch)
+    c.drawString(0.70 * inch, 2.11 * inch, "Policy #:")
+    c.line(1.32 * inch, 2.08 * inch, 3.85 * inch, 2.08 * inch)
 
-    c.drawString(0.70 * inch, 2.01 * inch, "Group #:")
-    c.line(1.25 * inch, 1.98 * inch, 3.85 * inch, 1.98 * inch)
+    c.drawString(0.70 * inch, 1.79 * inch, "Group #:")
+    c.line(1.28 * inch, 1.70 * inch, 3.85 * inch, 1.70 * inch)
 
     # Specimen box
-    c.rect(4.25 * inch, 1.45 * inch, 3.5 * inch, 1.10 * inch)
+    c.rect(4.35 * inch, 1.05 * inch, 3.5 * inch, 2.10 * inch)
     c.setFont("Helvetica-Bold", 11)
-    c.drawString(4.40 * inch, 2.40 * inch, "SPECIMEN INFORMATION")
-    c.line(4.25 * inch, 2.30 * inch, 7.75 * inch, 2.30 * inch)
+    c.drawString(4.40 * inch, 2.90 * inch, "SPECIMEN INFORMATION")
+    c.line(4.35 * inch, 2.77 * inch, 7.75 * inch, 2.77 * inch)
 
     c.setFont("Helvetica", 10.5)
-    c.drawString(4.40 * inch, 2.83 * inch, "Collection Date:")
-    c.line(5.90 * inch, 2.80 * inch, 7.55 * inch, 2.80 * inch)
+    c.drawString(4.40 * inch, 2.13 * inch, "Collection Date:")
+    c.line(5.90 * inch, 2.10 * inch, 7.55 * inch, 2.10 * inch)
 
     c.drawString(4.40 * inch, 2.41 * inch, "Time:")
-    c.line(5.15 * inch, 2.38 * inch, 6.55 * inch, 2.38 * inch)
+    c.line(4.85 * inch, 2.38 * inch, 6.55 * inch, 2.38 * inch)
     draw_checkbox(c, 6.92 * inch, 2.35 * inch, 10)
     c.drawString(7.08 * inch, 2.41 * inch, "AM")
     draw_checkbox(c, 7.35 * inch, 2.35 * inch, 10)
@@ -499,14 +495,12 @@ def create_template_pdf(output_pdf_path: str):
     c.drawString(5.28 * inch, 1.41 * inch, "Urine")
     draw_checkbox(c, 5.82 * inch, 1.35 * inch, 10)
     c.drawString(5.98 * inch, 1.41 * inch, "Blood")
-    draw_checkbox(c, 6.58 * inch, 1.35 * inch, 10)
-    c.drawString(6.74 * inch, 1.41 * inch, "Other:")
-    c.line(6.92 * inch, 1.38 * inch, 7.60 * inch, 1.38 * inch)
+
 
     # Signature
     c.setFont("Helvetica-Bold", 11)
     c.drawString(0.58 * inch, 0.75 * inch, "PHYSICIAN SIGNATURE:")
-    c.line(1.75 * inch, 0.72 * inch, 5.15 * inch, 0.72 * inch)
+    c.line(2.75 * inch, 0.72 * inch, 5.15 * inch, 0.72 * inch)
     c.drawString(5.45 * inch, 0.75 * inch, "DATE:")
     c.line(6.05 * inch, 0.72 * inch, 7.55 * inch, 0.72 * inch)
 
@@ -827,6 +821,7 @@ def generate_dataset():
     template_pdf_path = os.path.join(OUTPUT_DIR, TEMPLATE_PDF_NAME)
     create_template_pdf(template_pdf_path)
     print(f"Template created: {template_pdf_path}")
+    return
 
     manifest = []
     metadata_rows = []

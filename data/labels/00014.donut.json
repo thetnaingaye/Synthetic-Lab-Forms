@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Emily Joseph Anderson",
+    "dob": "04/07/2001",
+    "gender": "Female",
+    "patient_id": "6IIDLRYE",
+    "patient_phone": "(991) 684-6722",
+    "patient_address": "USS Smith, FPO AP 74293",
+    "physician_name": "Dr. Debbie Bryant",
+    "npi": "0762780948",
+    "physician_phone": "(908) 717-8202",
+    "fax": "(693) 465-8152",
+    "test_requests": {
+      "CBC": false,
+      "CMP": false,
+      "BMP": false,
+      "Lipid Panel": true,
+      "Electrolyte Panel": true,
+      "Liver Function Tests": false,
+      "Kidney Function Panel": false,
+      "TSH": false,
+      "Hemoglobin A1c": true,
+      "Urinalysis": true,
+      "Iron Studies": true,
+      "PT/INR": false,
+      "PTT": true
+    },
+    "clinical_info": "Fatigue and dizziness; rule out anemia and thyroid dysfunction.",
+    "insurance_provider": "Cigna",
+    "policy_number": "FQJG02U1G4",
+    "group_number": "63SDYGFL",
+    "collection_date": "11/02/2025",
+    "collection_time": "03:00",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Urine",
+    "physician_signature": "Dr. Debbie Bryant",
+    "order_date": "10/27/2025"
+  }
+}

@@ -675,6 +675,7 @@ def write_metadata_jsonl(records, output_path):
         for item in records:
             record = item["record"]
             file_name = item["file_name"]
+            test_requests = build_test_requests_fields(record["tests_requested"])
 
             text_json_string = json.dumps({
                 "patient_name": record["patient_name"],
@@ -687,7 +688,7 @@ def write_metadata_jsonl(records, output_path):
                 "npi": record["npi"],
                 "physician_phone": record["physician_phone"],
                 "fax": record["fax"],
-                "tests_requested": record["tests_requested"],
+                "test_requests": test_requests,
                 "clinical_info": record["clinical_info"],
                 "insurance_provider": record["insurance_provider"],
                 "policy_number": record["policy_number"],
@@ -709,7 +710,16 @@ def write_metadata_jsonl(records, output_path):
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
+def build_test_requests_fields(selected_tests: list[str]) -> dict:
+    """
+    Convert selected tests list to explicit per-test boolean fields.
+    """
+    selected = set(selected_tests)
+    return {test_name: test_name in selected for test_name in AVAILABLE_TESTS}
+
+
 def build_annotation(record: dict) -> dict:
+    test_requests = build_test_requests_fields(record["tests_requested"])
     return {
         "sample_id": record["sample_id"],
         "form_type": "lab_test_order_form",
@@ -724,7 +734,7 @@ def build_annotation(record: dict) -> dict:
             "npi": record["npi"],
             "physician_phone": record["physician_phone"],
             "fax": record["fax"],
-            "tests_requested": record["tests_requested"],
+            "test_requests": test_requests,
             "clinical_info": record["clinical_info"],
             "insurance_provider": record["insurance_provider"],
             "policy_number": record["policy_number"],
@@ -744,6 +754,7 @@ def build_donut_gt(record: dict) -> dict:
     """
     Optional Donut-style JSON structure.
     """
+    test_requests = build_test_requests_fields(record["tests_requested"])
     return {
         "gt_parse": {
             "patient_name": record["patient_name"],
@@ -756,7 +767,7 @@ def build_donut_gt(record: dict) -> dict:
             "npi": record["npi"],
             "physician_phone": record["physician_phone"],
             "fax": record["fax"],
-            "tests_requested": record["tests_requested"],
+            "test_requests": test_requests,
             "clinical_info": record["clinical_info"],
             "insurance_provider": record["insurance_provider"],
             "policy_number": record["policy_number"],

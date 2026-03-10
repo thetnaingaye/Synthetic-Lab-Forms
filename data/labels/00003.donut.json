@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Luke Michelle Ray",
+    "dob": "09/26/1981",
+    "gender": "Male",
+    "patient_id": "HWJR64DP",
+    "patient_phone": "(207) 627-5400",
+    "patient_address": "31647 Martin Knoll Apt. 419, New Jessica, GA 61090",
+    "physician_name": "Dr. Janet Williams",
+    "npi": "8958511387",
+    "physician_phone": "(882) 217-8461",
+    "fax": "(989) 880-7398",
+    "test_requests": {
+      "CBC": false,
+      "CMP": true,
+      "BMP": true,
+      "Lipid Panel": false,
+      "Electrolyte Panel": true,
+      "Liver Function Tests": false,
+      "Kidney Function Panel": false,
+      "TSH": false,
+      "Hemoglobin A1c": false,
+      "Urinalysis": false,
+      "Iron Studies": true,
+      "PT/INR": true,
+      "PTT": false
+    },
+    "clinical_info": "Hyperlipidemia follow-up with cardiovascular risk screening.",
+    "insurance_provider": "Cigna",
+    "policy_number": "FZNBQH7M35",
+    "group_number": "IXOKC1MS",
+    "collection_date": "03/27/2025",
+    "collection_time": "02:15",
+    "am_pm": "PM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "physician_signature": "Dr. Janet Williams",
+    "order_date": "02/23/2026"
+  }
+}

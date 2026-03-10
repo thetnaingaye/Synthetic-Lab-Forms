@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Christine John Garcia",
+    "dob": "09/21/1989",
+    "gender": "Female",
+    "patient_id": "LQHRRPZL",
+    "patient_phone": "(381) 866-1921",
+    "patient_address": "22602 Patton Loop, West Erik, UT 14669",
+    "physician_name": "Dr. Kimberly Henson",
+    "npi": "1592416406",
+    "physician_phone": "(153) 727-8018",
+    "fax": "(134) 285-6565",
+    "test_requests": {
+      "CBC": true,
+      "CMP": true,
+      "BMP": false,
+      "Lipid Panel": false,
+      "Electrolyte Panel": false,
+      "Liver Function Tests": true,
+      "Kidney Function Panel": false,
+      "TSH": true,
+      "Hemoglobin A1c": false,
+      "Urinalysis": false,
+      "Iron Studies": false,
+      "PT/INR": false,
+      "PTT": false
+    },
+    "clinical_info": "Renal function monitoring due to hypertension.",
+    "insurance_provider": "Cigna",
+    "policy_number": "4W3ZKWDEEK",
+    "group_number": "GYSPENGW",
+    "collection_date": "03/19/2025",
+    "collection_time": "05:45",
+    "am_pm": "AM",
+    "fasting": "true",
+    "specimen_type": "Urine",
+    "physician_signature": "Dr. Kimberly Henson",
+    "order_date": "05/29/2025"
+  }
+}

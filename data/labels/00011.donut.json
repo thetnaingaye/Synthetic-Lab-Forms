@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Jeremy Michelle Pierce",
+    "dob": "10/20/2003",
+    "gender": "Male",
+    "patient_id": "7R31QW6A",
+    "patient_phone": "(219) 647-2126",
+    "patient_address": "26773 Barrera Expressway, Smithfurt, KS 60139",
+    "physician_name": "Dr. Brent Kidd",
+    "npi": "6084565720",
+    "physician_phone": "(351) 653-9575",
+    "fax": "(080) 337-3026",
+    "test_requests": {
+      "CBC": true,
+      "CMP": true,
+      "BMP": false,
+      "Lipid Panel": true,
+      "Electrolyte Panel": false,
+      "Liver Function Tests": true,
+      "Kidney Function Panel": false,
+      "TSH": false,
+      "Hemoglobin A1c": false,
+      "Urinalysis": false,
+      "Iron Studies": false,
+      "PT/INR": true,
+      "PTT": true
+    },
+    "clinical_info": "Fatigue and dizziness; rule out anemia and thyroid dysfunction.",
+    "insurance_provider": "Humana",
+    "policy_number": "0LBT3G2QZW",
+    "group_number": "3C1QKBHB",
+    "collection_date": "10/02/2025",
+    "collection_time": "12:30",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "physician_signature": "Dr. Brent Kidd",
+    "order_date": "06/04/2025"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Zachary Charles Lewis",
+    "dob": "03/12/1948",
+    "gender": "Male",
+    "patient_id": "KGEX08N6",
+    "patient_phone": "(493) 098-1819",
+    "patient_address": "4278 Carr Valley, Lake Lisaport, TN 14078",
+    "physician_name": "Dr. Joseph Mahoney",
+    "npi": "3198794743",
+    "physician_phone": "(241) 187-0669",
+    "fax": "(820) 546-8204",
+    "test_requests": {
+      "CBC": true,
+      "CMP": true,
+      "BMP": false,
+      "Lipid Panel": false,
+      "Electrolyte Panel": false,
+      "Liver Function Tests": false,
+      "Kidney Function Panel": true,
+      "TSH": false,
+      "Hemoglobin A1c": false,
+      "Urinalysis": true,
+      "Iron Studies": false,
+      "PT/INR": false,
+      "PTT": false
+    },
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Aetna",
+    "policy_number": "11F9I6UU13",
+    "group_number": "I59SOJUV",
+    "collection_date": "12/10/2025",
+    "collection_time": "06:00",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "physician_signature": "Dr. Joseph Mahoney",
+    "order_date": "05/29/2025"
+  }
+}

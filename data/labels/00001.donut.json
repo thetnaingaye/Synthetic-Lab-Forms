@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Mark Angel Hill",
+    "dob": "03/11/1954",
+    "gender": "Male",
+    "patient_id": "BHSAHXTH",
+    "patient_phone": "(580) 863-1930",
+    "patient_address": "600 Jeffery Parkways, New Jamesside, MT 29394",
+    "physician_name": "Dr. Jeffrey Doyle",
+    "npi": "0868759358",
+    "physician_phone": "(685) 702-2021",
+    "fax": "(263) 322-9661",
+    "test_requests": {
+      "CBC": false,
+      "CMP": false,
+      "BMP": false,
+      "Lipid Panel": true,
+      "Electrolyte Panel": true,
+      "Liver Function Tests": false,
+      "Kidney Function Panel": false,
+      "TSH": false,
+      "Hemoglobin A1c": false,
+      "Urinalysis": false,
+      "Iron Studies": false,
+      "PT/INR": true,
+      "PTT": false
+    },
+    "clinical_info": "Hyperlipidemia follow-up with cardiovascular risk screening.",
+    "insurance_provider": "Aetna",
+    "policy_number": "QJ7YHL1C32",
+    "group_number": "OC6UZHR5",
+    "collection_date": "04/14/2025",
+    "collection_time": "04:15",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "physician_signature": "Dr. Jeffrey Doyle",
+    "order_date": "12/26/2025"
+  }
+}

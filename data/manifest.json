@@ -1,0 +1,142 @@
+[
+  {
+    "sample_id": "00001",
+    "pdf": "data/pdfs/00001.pdf",
+    "image": "data/img/00001.jpg",
+    "label_json": "data/labels/00001.json",
+    "label_donut_json": "data/labels/00001.donut.json"
+  },
+  {
+    "sample_id": "00002",
+    "pdf": "data/pdfs/00002.pdf",
+    "image": "data/img/00002.jpg",
+    "label_json": "data/labels/00002.json",
+    "label_donut_json": "data/labels/00002.donut.json"
+  },
+  {
+    "sample_id": "00003",
+    "pdf": "data/pdfs/00003.pdf",
+    "image": "data/img/00003.jpg",
+    "label_json": "data/labels/00003.json",
+    "label_donut_json": "data/labels/00003.donut.json"
+  },
+  {
+    "sample_id": "00004",
+    "pdf": "data/pdfs/00004.pdf",
+    "image": "data/img/00004.jpg",
+    "label_json": "data/labels/00004.json",
+    "label_donut_json": "data/labels/00004.donut.json"
+  },
+  {
+    "sample_id": "00005",
+    "pdf": "data/pdfs/00005.pdf",
+    "image": "data/img/00005.jpg",
+    "label_json": "data/labels/00005.json",
+    "label_donut_json": "data/labels/00005.donut.json"
+  },
+  {
+    "sample_id": "00006",
+    "pdf": "data/pdfs/00006.pdf",
+    "image": "data/img/00006.jpg",
+    "label_json": "data/labels/00006.json",
+    "label_donut_json": "data/labels/00006.donut.json"
+  },
+  {
+    "sample_id": "00007",
+    "pdf": "data/pdfs/00007.pdf",
+    "image": "data/img/00007.jpg",
+    "label_json": "data/labels/00007.json",
+    "label_donut_json": "data/labels/00007.donut.json"
+  },
+  {
+    "sample_id": "00008",
+    "pdf": "data/pdfs/00008.pdf",
+    "image": "data/img/00008.jpg",
+    "label_json": "data/labels/00008.json",
+    "label_donut_json": "data/labels/00008.donut.json"
+  },
+  {
+    "sample_id": "00009",
+    "pdf": "data/pdfs/00009.pdf",
+    "image": "data/img/00009.jpg",
+    "label_json": "data/labels/00009.json",
+    "label_donut_json": "data/labels/00009.donut.json"
+  },
+  {
+    "sample_id": "00010",
+    "pdf": "data/pdfs/00010.pdf",
+    "image": "data/img/00010.jpg",
+    "label_json": "data/labels/00010.json",
+    "label_donut_json": "data/labels/00010.donut.json"
+  },
+  {
+    "sample_id": "00011",
+    "pdf": "data/pdfs/00011.pdf",
+    "image": "data/img/00011.jpg",
+    "label_json": "data/labels/00011.json",
+    "label_donut_json": "data/labels/00011.donut.json"
+  },
+  {
+    "sample_id": "00012",
+    "pdf": "data/pdfs/00012.pdf",
+    "image": "data/img/00012.jpg",
+    "label_json": "data/labels/00012.json",
+    "label_donut_json": "data/labels/00012.donut.json"
+  },
+  {
+    "sample_id": "00013",
+    "pdf": "data/pdfs/00013.pdf",
+    "image": "data/img/00013.jpg",
+    "label_json": "data/labels/00013.json",
+    "label_donut_json": "data/labels/00013.donut.json"
+  },
+  {
+    "sample_id": "00014",
+    "pdf": "data/pdfs/00014.pdf",
+    "image": "data/img/00014.jpg",
+    "label_json": "data/labels/00014.json",
+    "label_donut_json": "data/labels/00014.donut.json"
+  },
+  {
+    "sample_id": "00015",
+    "pdf": "data/pdfs/00015.pdf",
+    "image": "data/img/00015.jpg",
+    "label_json": "data/labels/00015.json",
+    "label_donut_json": "data/labels/00015.donut.json"
+  },
+  {
+    "sample_id": "00016",
+    "pdf": "data/pdfs/00016.pdf",
+    "image": "data/img/00016.jpg",
+    "label_json": "data/labels/00016.json",
+    "label_donut_json": "data/labels/00016.donut.json"
+  },
+  {
+    "sample_id": "00017",
+    "pdf": "data/pdfs/00017.pdf",
+    "image": "data/img/00017.jpg",
+    "label_json": "data/labels/00017.json",
+    "label_donut_json": "data/labels/00017.donut.json"
+  },
+  {
+    "sample_id": "00018",
+    "pdf": "data/pdfs/00018.pdf",
+    "image": "data/img/00018.jpg",
+    "label_json": "data/labels/00018.json",
+    "label_donut_json": "data/labels/00018.donut.json"
+  },
+  {
+    "sample_id": "00019",
+    "pdf": "data/pdfs/00019.pdf",
+    "image": "data/img/00019.jpg",
+    "label_json": "data/labels/00019.json",
+    "label_donut_json": "data/labels/00019.donut.json"
+  },
+  {
+    "sample_id": "00020",
+    "pdf": "data/pdfs/00020.pdf",
+    "image": "data/img/00020.jpg",
+    "label_json": "data/labels/00020.json",
+    "label_donut_json": "data/labels/00020.donut.json"
+  }
+]

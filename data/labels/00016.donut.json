@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Teresa Dennis Wilson",
+    "dob": "03/03/1956",
+    "gender": "Female",
+    "patient_id": "UHFJ7UPF",
+    "patient_phone": "(338) 466-2896",
+    "patient_address": "534 King Vista, North Cynthiaview, AZ 00965",
+    "physician_name": "Dr. Daniel Tran",
+    "npi": "4171749560",
+    "physician_phone": "(089) 674-8270",
+    "fax": "(536) 664-4050",
+    "test_requests": {
+      "CBC": false,
+      "CMP": false,
+      "BMP": false,
+      "Lipid Panel": false,
+      "Electrolyte Panel": false,
+      "Liver Function Tests": false,
+      "Kidney Function Panel": false,
+      "TSH": true,
+      "Hemoglobin A1c": false,
+      "Urinalysis": false,
+      "Iron Studies": false,
+      "PT/INR": true,
+      "PTT": true
+    },
+    "clinical_info": "Vitamin deficiency evaluation with persistent fatigue.",
+    "insurance_provider": "Kaiser Permanente",
+    "policy_number": "J9A3Y36DDF",
+    "group_number": "GS3JONOU",
+    "collection_date": "03/18/2025",
+    "collection_time": "06:15",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "physician_signature": "Dr. Daniel Tran",
+    "order_date": "10/07/2025"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Connor Collin Jordan",
+    "dob": "03/09/1951",
+    "gender": "Male",
+    "patient_id": "C3C54WSQ",
+    "patient_phone": "(578) 486-3410",
+    "patient_address": "65133 Amanda Dam, Whitemouth, IA 10381",
+    "physician_name": "Dr. Rodney Owens",
+    "npi": "1837512445",
+    "physician_phone": "(132) 435-7600",
+    "fax": "(627) 698-3513",
+    "test_requests": {
+      "CBC": true,
+      "CMP": true,
+      "BMP": false,
+      "Lipid Panel": false,
+      "Electrolyte Panel": true,
+      "Liver Function Tests": false,
+      "Kidney Function Panel": false,
+      "TSH": true,
+      "Hemoglobin A1c": false,
+      "Urinalysis": true,
+      "Iron Studies": false,
+      "PT/INR": true,
+      "PTT": false
+    },
+    "clinical_info": "Suspected liver function abnormality; repeat chemistry panel.",
+    "insurance_provider": "Aetna",
+    "policy_number": "V7LN23Y30Y",
+    "group_number": "SXPNNGH8",
+    "collection_date": "07/04/2025",
+    "collection_time": "06:00",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Blood",
+    "physician_signature": "Dr. Rodney Owens",
+    "order_date": "11/14/2025"
+  }
+}

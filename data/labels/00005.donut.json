@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Judy Joseph Wright",
+    "dob": "06/26/1963",
+    "gender": "Female",
+    "patient_id": "PNSM43D8",
+    "patient_phone": "(687) 479-2854",
+    "patient_address": "3287 Katelyn Wall Apt. 226, South Patrickmouth, NC 33454",
+    "physician_name": "Dr. Anna Baker",
+    "npi": "4728808246",
+    "physician_phone": "(308) 127-3872",
+    "fax": "(090) 747-6647",
+    "test_requests": {
+      "CBC": false,
+      "CMP": true,
+      "BMP": false,
+      "Lipid Panel": true,
+      "Electrolyte Panel": false,
+      "Liver Function Tests": false,
+      "Kidney Function Panel": false,
+      "TSH": false,
+      "Hemoglobin A1c": false,
+      "Urinalysis": true,
+      "Iron Studies": true,
+      "PT/INR": false,
+      "PTT": false
+    },
+    "clinical_info": "Fatigue and dizziness; rule out anemia and thyroid dysfunction.",
+    "insurance_provider": "Cigna",
+    "policy_number": "HYLURTP0LZ",
+    "group_number": "JJEGET1G",
+    "collection_date": "11/19/2025",
+    "collection_time": "02:30",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Urine",
+    "physician_signature": "Dr. Anna Baker",
+    "order_date": "10/19/2025"
+  }
+}

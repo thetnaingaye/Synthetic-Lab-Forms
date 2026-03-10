@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "James Benjamin Ruiz",
+    "dob": "10/26/1970",
+    "gender": "Male",
+    "patient_id": "U8S63E1O",
+    "patient_phone": "(026) 711-3283",
+    "patient_address": "03654 Tammy Harbors, Darlenefurt, TX 70783",
+    "physician_name": "Dr. James Sellers",
+    "npi": "1663077476",
+    "physician_phone": "(844) 588-0966",
+    "fax": "(873) 984-3251",
+    "test_requests": {
+      "CBC": true,
+      "CMP": false,
+      "BMP": false,
+      "Lipid Panel": false,
+      "Electrolyte Panel": false,
+      "Liver Function Tests": true,
+      "Kidney Function Panel": false,
+      "TSH": false,
+      "Hemoglobin A1c": false,
+      "Urinalysis": true,
+      "Iron Studies": false,
+      "PT/INR": false,
+      "PTT": true
+    },
+    "clinical_info": "Urinary symptoms; screen for infection and related abnormalities.",
+    "insurance_provider": "Cigna",
+    "policy_number": "61BW4A7FQ9",
+    "group_number": "P965K55D",
+    "collection_date": "09/06/2025",
+    "collection_time": "09:30",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "physician_signature": "Dr. James Sellers",
+    "order_date": "01/26/2026"
+  }
+}

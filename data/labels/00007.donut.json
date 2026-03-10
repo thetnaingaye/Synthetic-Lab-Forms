@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Brittany Kathryn Ryan",
+    "dob": "06/21/1995",
+    "gender": "Female",
+    "patient_id": "6AF58C2J",
+    "patient_phone": "(630) 365-9684",
+    "patient_address": "0154 Brian Wells Apt. 171, East Donna, OH 22144",
+    "physician_name": "Dr. Kimberly Moreno",
+    "npi": "5626220977",
+    "physician_phone": "(112) 030-3424",
+    "fax": "(611) 636-4526",
+    "test_requests": {
+      "CBC": true,
+      "CMP": false,
+      "BMP": true,
+      "Lipid Panel": false,
+      "Electrolyte Panel": false,
+      "Liver Function Tests": false,
+      "Kidney Function Panel": false,
+      "TSH": true,
+      "Hemoglobin A1c": false,
+      "Urinalysis": false,
+      "Iron Studies": true,
+      "PT/INR": true,
+      "PTT": true
+    },
+    "clinical_info": "Urinary symptoms; screen for infection and related abnormalities.",
+    "insurance_provider": "Cigna",
+    "policy_number": "Y6QKTC89K8",
+    "group_number": "YQK94DNM",
+    "collection_date": "10/09/2025",
+    "collection_time": "09:30",
+    "am_pm": "AM",
+    "fasting": "false",
+    "specimen_type": "Blood",
+    "physician_signature": "Dr. Kimberly Moreno",
+    "order_date": "02/26/2026"
+  }
+}

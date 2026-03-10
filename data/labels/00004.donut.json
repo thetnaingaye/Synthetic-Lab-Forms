@@ -1,0 +1,40 @@
+{
+  "gt_parse": {
+    "patient_name": "Jamie Veronica Bowman",
+    "dob": "08/28/1949",
+    "gender": "Female",
+    "patient_id": "5UZNOFY6",
+    "patient_phone": "(887) 286-4591",
+    "patient_address": "05641 Robin Port, Jasonfort, MO 84760",
+    "physician_name": "Dr. Angela Cohen",
+    "npi": "1455374884",
+    "physician_phone": "(941) 847-8274",
+    "fax": "(247) 238-0131",
+    "test_requests": {
+      "CBC": true,
+      "CMP": false,
+      "BMP": true,
+      "Lipid Panel": true,
+      "Electrolyte Panel": false,
+      "Liver Function Tests": false,
+      "Kidney Function Panel": false,
+      "TSH": false,
+      "Hemoglobin A1c": false,
+      "Urinalysis": false,
+      "Iron Studies": false,
+      "PT/INR": false,
+      "PTT": true
+    },
+    "clinical_info": "Hyperlipidemia follow-up with cardiovascular risk screening.",
+    "insurance_provider": "Blue Cross Blue Shield",
+    "policy_number": "OLQC3O18A5",
+    "group_number": "UR7KO64T",
+    "collection_date": "06/03/2025",
+    "collection_time": "01:15",
+    "am_pm": "PM",
+    "fasting": "true",
+    "specimen_type": "Urine",
+    "physician_signature": "Dr. Angela Cohen",
+    "order_date": "07/03/2025"
+  }
+}

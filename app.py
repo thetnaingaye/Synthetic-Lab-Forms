@@ -22,9 +22,9 @@ from reportlab.pdfgen import canvas
 # CONFIG
 # ============================================================
 
-OUTPUT_DIR = "synthetic_lab_forms"
-TEMPLATE_PDF_NAME = "lab_test_order_form_template_1.pdf"
-NUM_SAMPLES = 200
+OUTPUT_DIR = "data"
+TEMPLATE_PDF_NAME = "lab_test_order_form_template.pdf"
+NUM_SAMPLES = 20
 IMAGE_DPI = 180
 
 # Turn these on/off
@@ -49,7 +49,7 @@ FONT_BOLDS = ["Helvetica-Bold", "Times-Bold", "Courier-Bold"]
 
 # Output folders
 PDF_DIR = "pdfs"
-IMG_DIR = "images"
+IMG_DIR = "img"
 LABEL_DIR = "labels"
 
 # ============================================================
@@ -70,17 +70,6 @@ AVAILABLE_TESTS = [
     "Iron Studies",
     "PT/INR",
     "PTT",
-]
-
-OTHER_TESTS = [
-    "Ferritin",
-    "B12",
-    "Folate",
-    "Magnesium",
-    "Vitamin B6",
-    "D-Dimer",
-    "CRP",
-    "PSA",
 ]
 
 CLINICAL_NOTES = [
@@ -105,8 +94,7 @@ INSURANCE_COMPANIES = [
     "Kaiser Permanente",
 ]
 
-SPECIMEN_TYPES = ["Urine", "Blood", "Other"]
-SPECIMEN_OTHER_VALUES = ["Saliva", "Stool", "Sputum"]
+SPECIMEN_TYPES = ["Urine", "Blood"]
 
 SPECIALTIES = [
     "Internal Medicine",
@@ -179,8 +167,7 @@ def random_time_12h():
 
 def choose_tests():
     selected = random.sample(AVAILABLE_TESTS, random.randint(3, 6))
-    other = random.choice(OTHER_TESTS) if random.random() < 0.25 else ""
-    return selected, other
+    return selected
 
 
 def choose_font(regular=True):
@@ -204,40 +191,37 @@ def jitter(val, amount=1.5):
 
 FIELD_POSITIONS = {
     # Patient information
-    "patient_name": (1.45 * inch, 8.72 * inch),
-    "dob": (1.55 * inch, 8.28 * inch),
-    "patient_id": (1.45 * inch, 7.82 * inch),
-    "patient_phone": (1.12 * inch, 7.38 * inch),
-    "patient_address": (1.02 * inch, 6.95 * inch),
+    "patient_name": (1.75 * inch, 8.78 * inch),
+    "dob": (1.75 * inch, 8.35 * inch),
+    "patient_id": (1.55 * inch, 7.65 * inch),
+    "patient_phone": (1.32 * inch, 7.35 * inch),
+    "patient_address": (1.32 * inch, 7.00 * inch),
 
     # Physician information
-    "physician_name": (5.65 * inch, 8.72 * inch),
-    "npi": (5.28 * inch, 8.28 * inch),
-    "physician_phone": (5.20 * inch, 7.84 * inch),
-    "fax": (5.00 * inch, 7.40 * inch),
+    "physician_name": (5.75 * inch, 8.82 * inch),
+    "npi": (5.38 * inch, 8.35 * inch),
+    "physician_phone": (5.20 * inch, 7.94 * inch),
+    "fax": (5.00 * inch, 7.50 * inch),
 
     # Clinical box start
-    "clinical_box": (0.75 * inch, 4.18 * inch, 7.00 * inch, 0.60 * inch),
+    "clinical_box": (0.75 * inch, 3.48 * inch, 7.00 * inch, 0.60 * inch),
 
     # Insurance information
-    "insurance_provider": (1.90 * inch, 2.80 * inch),
-    "policy_number": (1.32 * inch, 2.38 * inch),
-    "group_number": (1.25 * inch, 1.98 * inch),
+    "insurance_provider": (2.05* inch, 2.45* inch),
+    "policy_number": (1.35 * inch, 2.15 * inch),
+    "group_number": (1.35 * inch, 1.78 * inch),
 
     # Specimen information
-    "collection_date": (5.90 * inch, 2.80 * inch),
-    "collection_time": (5.15 * inch, 2.38 * inch),
-    "specimen_other_text": (6.92 * inch, 1.38 * inch),
+    "collection_date": (5.90 * inch, 2.15 * inch),
+    "collection_time": (5.15 * inch, 2.45 * inch),
 
     # Signature / date
-    "physician_signature": (1.75 * inch, 0.72 * inch),
-    "order_date": (6.05 * inch, 0.72 * inch),
+    "physician_signature": (2.75 * inch, 0.82 * inch),
+    "order_date": (6.05 * inch, 0.82 * inch),
 
     # Gender text area
     "gender_text": (1.28 * inch, 7.98 * inch),
 
-    # Tests other text
-    "tests_other_text": (6.12 * inch, 5.18 * inch),
 }
 
 CHECKBOXES = {
@@ -263,8 +247,6 @@ CHECKBOXES = {
     "PT/INR": (0.72 * inch, 4.35 * inch),
     "PTT": (2.05 * inch, 4.35 * inch),
 
-    "OtherTest": (0.72 * inch, 4.03 * inch),
-
     "AM": (6.92 * inch, 2.38 * inch),
     "PM": (7.35 * inch, 2.38 * inch),
 
@@ -273,7 +255,6 @@ CHECKBOXES = {
 
     "Urine": (5.12 * inch, 1.38 * inch),
     "Blood": (5.82 * inch, 1.38 * inch),
-    "SpecimenOther": (6.58 * inch, 1.38 * inch),
 }
 
 
@@ -289,10 +270,9 @@ def generate_fake_record(sample_id: int) -> dict:
     patient_name = f"{first_name} {middle_name} {last_name}"
 
     physician_name = f"Dr. {fake.first_name()} {fake.last_name()}"
-    tests_requested, tests_other = choose_tests()
+    tests_requested = choose_tests()
     collection_time, am_pm = random_time_12h()
     specimen_type = random.choice(SPECIMEN_TYPES)
-    specimen_other_text = random.choice(SPECIMEN_OTHER_VALUES) if specimen_type == "Other" else ""
 
     return {
         "sample_id": f"{sample_id:05d}",
@@ -307,7 +287,6 @@ def generate_fake_record(sample_id: int) -> dict:
         "physician_phone": random_phone(),
         "fax": random_phone(),
         "tests_requested": tests_requested,
-        "tests_other": tests_other,
         "clinical_info": random.choice(CLINICAL_NOTES),
         "insurance_provider": random.choice(INSURANCE_COMPANIES),
         "policy_number": random_policy_number(),
@@ -317,7 +296,6 @@ def generate_fake_record(sample_id: int) -> dict:
         "am_pm": am_pm,
         "fasting": random.choice([True, False]),
         "specimen_type": specimen_type,
-        "specimen_other_text": specimen_other_text,
         "physician_signature": physician_name,
         "order_date": random_recent_date(),
         "physician_specialty": random.choice(SPECIALTIES),
@@ -348,7 +326,7 @@ def create_template_pdf(output_pdf_path: str):
     c.rect(0.55 * inch, 6.85 * inch, 3.75 * inch, 2.85 * inch)
     c.setFont("Helvetica-Bold", 11)
     c.drawString(0.7 * inch, 9.42 * inch, "PATIENT INFORMATION")
-    c.line(0.55 * inch, 9.28 * inch, 4.05 * inch, 9.28 * inch)
+    c.line(0.55 * inch, 9.28 * inch, 4.30 * inch, 9.28 * inch)
 
     c.setFont("Helvetica", 11)
     c.drawString(0.7 * inch, 8.75 * inch, "Patient Name:")
@@ -366,8 +344,8 @@ def create_template_pdf(output_pdf_path: str):
     c.drawString(0.7 * inch, 7.65 * inch, "Patient ID:")
     c.line(1.45 * inch, 7.62 * inch, 3.85 * inch, 7.62 * inch)
 
-    c.drawString(0.7 * inch, 7.35 * inch, "Phone:")
-    c.line(1.22 * inch, 7.32 * inch, 3.85 * inch, 7.32 * inch)
+    c.drawString(0.7 * inch, 7.30 * inch, "Phone:")
+    c.line(1.22 * inch, 7.28 * inch, 3.85 * inch, 7.28 * inch)
 
     c.drawString(0.7 * inch, 6.98 * inch, "Address:")
     c.line(1.30 * inch, 6.95 * inch, 4.15 * inch, 6.95 * inch)
@@ -376,7 +354,7 @@ def create_template_pdf(output_pdf_path: str):
     c.rect(4.45 * inch, 6.85* inch, 3.5 * inch, 2.85 * inch)
     c.setFont("Helvetica-Bold", 11)
     c.drawString(4.6 * inch, 9.42 * inch, "ORDERING PHYSICIAN")
-    c.line(4.45 * inch, 9.28 * inch, 7.75 * inch, 9.28 * inch)
+    c.line(4.45 * inch, 9.28 * inch, 7.95 * inch, 9.28 * inch)
 
     c.setFont("Helvetica", 11)
     c.drawString(4.55 * inch, 8.75 * inch, "Physician Name:")
@@ -394,7 +372,7 @@ def create_template_pdf(output_pdf_path: str):
     # Tests requested box
     c.rect(0.55 * inch, 4.18 * inch, 7.40 * inch, 2.55 * inch)
     c.setFont("Helvetica-Bold", 11)
-    c.drawCentredString(4.15 * inch, 6.55 * inch, "TESTS REQUESTED")
+    c.drawCentredString(4.15 * inch, 6.50 * inch, "TESTS REQUESTED")
     c.line(0.55 * inch, 6.38 * inch, 7.95 * inch, 6.38 * inch)
 
     c.setFont("Helvetica", 10.5)
@@ -455,10 +433,10 @@ def create_template_pdf(output_pdf_path: str):
     c.line(0.75 * inch, 3.38 * inch, 7.50 * inch, 3.38 * inch)
 
     # Insurance box
-    c.rect(0.55 * inch, 1.05 * inch, 3.6 * inch, 2.10 * inch)
+    c.rect(0.55 * inch, 1.05 * inch, 3.65 * inch, 2.10 * inch)
     c.setFont("Helvetica-Bold", 11)
     c.drawString(0.70 * inch, 2.90 * inch, "INSURANCE INFORMATION")
-    c.line(0.55 * inch, 2.77* inch, 4.05 * inch, 2.77 * inch)
+    c.line(0.55 * inch, 2.77* inch, 4.20 * inch, 2.77 * inch)
     c.setFont("Helvetica", 10.5)
     c.drawString(0.70 * inch, 2.43 * inch, "Insurance Provider:")
     c.line(1.95 * inch, 2.38 * inch, 3.85 * inch, 2.38 * inch)
@@ -470,10 +448,10 @@ def create_template_pdf(output_pdf_path: str):
     c.line(1.28 * inch, 1.70 * inch, 3.85 * inch, 1.70 * inch)
 
     # Specimen box
-    c.rect(4.35 * inch, 1.05 * inch, 3.5 * inch, 2.10 * inch)
+    c.rect(4.35 * inch, 1.05 * inch, 3.6 * inch, 2.10 * inch)
     c.setFont("Helvetica-Bold", 11)
     c.drawString(4.40 * inch, 2.90 * inch, "SPECIMEN INFORMATION")
-    c.line(4.35 * inch, 2.77 * inch, 7.75 * inch, 2.77 * inch)
+    c.line(4.35 * inch, 2.77 * inch, 7.95 * inch, 2.77 * inch)
 
     c.setFont("Helvetica", 10.5)
     c.drawString(4.40 * inch, 2.13 * inch, "Collection Date:")
@@ -571,17 +549,10 @@ def overlay_filled_content_on_template(template_pdf_path: str, output_pdf_path: 
     draw_text("collection_date", record["collection_date"])
     draw_text("collection_time", record["collection_time"])
 
-    if record["specimen_other_text"]:
-        draw_text("specimen_other_text", record["specimen_other_text"], font_size=9.5)
 
     draw_text("physician_signature", record["physician_signature"], font_size=10.0)
     draw_text("order_date", record["order_date"], font_size=10.0)
 
-    # Gender label text near line
-    draw_text("gender_text", record["gender"], font_size=10.0)
-
-    if record["tests_other"]:
-        draw_text("tests_other_text", record["tests_other"], font_size=9.5)
 
     # Clinical information
     c.setFont(regular_font, 9.5)
@@ -608,9 +579,6 @@ def overlay_filled_content_on_template(template_pdf_path: str, output_pdf_path: 
         if test in CHECKBOXES:
             mark(test)
 
-    if record["tests_other"]:
-        mark("OtherTest")
-
     mark("AM" if record["am_pm"] == "AM" else "PM")
     mark("Fasting" if record["fasting"] else "Non-Fasting")
 
@@ -618,8 +586,7 @@ def overlay_filled_content_on_template(template_pdf_path: str, output_pdf_path: 
         mark("Urine")
     elif record["specimen_type"] == "Blood":
         mark("Blood")
-    else:
-        mark("SpecimenOther")
+
 
     c.save()
     packet.seek(0)
@@ -721,7 +688,6 @@ def write_metadata_jsonl(records, output_path):
                 "physician_phone": record["physician_phone"],
                 "fax": record["fax"],
                 "tests_requested": record["tests_requested"],
-                "tests_other": record["tests_other"],
                 "clinical_info": record["clinical_info"],
                 "insurance_provider": record["insurance_provider"],
                 "policy_number": record["policy_number"],
@@ -731,7 +697,6 @@ def write_metadata_jsonl(records, output_path):
                 "am_pm": record["am_pm"],
                 "fasting": record["fasting"],
                 "specimen_type": record["specimen_type"],
-                "specimen_other_text": record["specimen_other_text"],
                 "physician_signature": record["physician_signature"],
                 "order_date": record["order_date"]
             }, ensure_ascii=False)
@@ -760,7 +725,6 @@ def build_annotation(record: dict) -> dict:
             "physician_phone": record["physician_phone"],
             "fax": record["fax"],
             "tests_requested": record["tests_requested"],
-            "tests_other": record["tests_other"],
             "clinical_info": record["clinical_info"],
             "insurance_provider": record["insurance_provider"],
             "policy_number": record["policy_number"],
@@ -770,7 +734,6 @@ def build_annotation(record: dict) -> dict:
             "am_pm": record["am_pm"],
             "fasting": record["fasting"],
             "specimen_type": record["specimen_type"],
-            "specimen_other_text": record["specimen_other_text"],
             "physician_signature": record["physician_signature"],
             "order_date": record["order_date"],
         }
@@ -794,7 +757,6 @@ def build_donut_gt(record: dict) -> dict:
             "physician_phone": record["physician_phone"],
             "fax": record["fax"],
             "tests_requested": record["tests_requested"],
-            "tests_other": record["tests_other"],
             "clinical_info": record["clinical_info"],
             "insurance_provider": record["insurance_provider"],
             "policy_number": record["policy_number"],
@@ -804,7 +766,6 @@ def build_donut_gt(record: dict) -> dict:
             "am_pm": record["am_pm"],
             "fasting": str(record["fasting"]).lower(),
             "specimen_type": record["specimen_type"],
-            "specimen_other_text": record["specimen_other_text"],
             "physician_signature": record["physician_signature"],
             "order_date": record["order_date"],
         }
@@ -821,7 +782,6 @@ def generate_dataset():
     template_pdf_path = os.path.join(OUTPUT_DIR, TEMPLATE_PDF_NAME)
     create_template_pdf(template_pdf_path)
     print(f"Template created: {template_pdf_path}")
-    return
 
     manifest = []
     metadata_rows = []
@@ -867,7 +827,7 @@ def generate_dataset():
     with open(manifest_path, "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=2, ensure_ascii=False)
 
-    metadata_jsonl_path = os.path.join(OUTPUT_DIR, "metadata.jsonl")
+    metadata_jsonl_path = os.path.join(OUTPUT_DIR,IMG_DIR, "metadata.jsonl")
     write_metadata_jsonl(metadata_rows, metadata_jsonl_path)
 
     print("\nDone.")
